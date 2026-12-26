@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Test</title>
+  <title>ReCraft Ninh Bình – Gian hàng tái chế</title>
   <link id="dynamic-favicon" rel="icon" type="image/svg+xml" href="" />
   <style>
     /* =====================================================================
@@ -13,7 +13,7 @@
     :root {
       --bg-ivory: #FFFDF5;
       --surface: #FFFFFF;
-      --surface-glass: rgba(255, 253, 245, 0.88);
+      --surface-glass: rgba(255, 253, 245, 0.90);
       --emerald: #0FA968;
       --emerald-deep: #096A43;
       --emerald-soft: #D1FAE5;
@@ -30,18 +30,12 @@
       --marigold-soft: #FEF3C7;
       --orchid: #8B5CF6;
       --orchid-soft: #DDD6FE;
-      --lime: #65A30D;
-      --lime-bright: #84CC16;
-      --lime-soft: #ECFCCB;
       --kraft: #D97736;
       --kraft-deep: #9A3412;
       --ink: #1F1A2E;
       --ink-soft: #524B68;
       --border: rgba(31, 26, 46, 0.10);
       --border-strong: rgba(31, 26, 46, 0.18);
-      --radius-sm: 12px;
-      --radius-md: 18px;
-      --radius-lg: 26px;
       --radius-pill: 9999px;
       --shadow-sm: 0 4px 12px rgba(31, 26, 46, 0.08);
       --shadow-md: 0 12px 28px -6px rgba(31, 26, 46, 0.14);
@@ -67,7 +61,7 @@
     body {
       font-family: var(--font-sans);
       color: var(--ink);
-      line-height: 1.48;
+      line-height: 1.5;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
@@ -112,18 +106,6 @@
       max-width: 1280px;
       margin: 0 auto;
       padding: 0 16px;
-    }
-
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
     }
 
     /* =====================================================================
@@ -195,9 +177,9 @@
     }
 
     .brand-badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 14px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
       background: var(--spectrum);
       padding: 2.5px;
       box-shadow: 0 6px 16px -4px rgba(139, 92, 246, 0.42);
@@ -220,7 +202,6 @@
       padding: 1px;
     }
 
-    /* Circular School Logo Emblem Styles */
     .school-logo-img {
       display: block;
       border-radius: 50%;
@@ -231,36 +212,15 @@
       flex-shrink: 0;
     }
     .school-logo-img.sl-xs { width: 16px; height: 16px; box-shadow: none; border-width: 1px; }
-    .school-logo-img.sl-sm { width: 20px; height: 20px; box-shadow: 0 1px 4px rgba(26, 14, 92, 0.22); border-width: 1px; }
-    .school-logo-img.sl-md { width: 28px; height: 28px; }
-    .school-logo-img.sl-lg { width: 38px; height: 38px; }
+    .school-logo-img.sl-md { width: 30px; height: 30px; }
+    .school-logo-img.sl-lg { width: 39px; height: 39px; }
     .school-logo-img.sl-xl { width: 54px; height: 54px; border-width: 2.5px; box-shadow: 0 6px 18px rgba(26, 14, 92, 0.28); }
-    .school-logo-img.sl-hero { width: 46px; height: 46px; border-width: 2.5px; }
-
-    .logo-drop-target.is-dragover {
-      outline: 3px dashed #0099E5 !important;
-      outline-offset: 4px;
-      border-radius: 50%;
-    }
-
-    .logo-manager-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding: 12px 14px;
-      margin-bottom: 16px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, #E0F7FF 0%, #FFFBEB 100%);
-      border: 2px solid rgba(0, 153, 229, 0.28);
-    }
 
     .brand-title {
-      font-size: 1.35rem;
+      font-size: 1.22rem;
       font-weight: 900;
       letter-spacing: -0.02em;
-      line-height: 1.05;
+      line-height: 1.08;
       background: linear-gradient(90deg, var(--emerald-deep), var(--aqua-deep), var(--lotus));
       -webkit-background-clip: text;
       background-clip: text;
@@ -268,17 +228,17 @@
     }
 
     .brand-sub {
-      font-size: 0.68rem;
+      font-size: 0.7rem;
       font-weight: 700;
       color: var(--ink-soft);
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
     }
 
     .header-search {
       position: relative;
-      flex: 1 1 170px;
+      flex: 1 1 180px;
       max-width: 420px;
-      min-width: 120px;
+      min-width: 130px;
     }
 
     .header-search svg {
@@ -297,11 +257,11 @@
       padding: 10px 16px 10px 40px;
       border-radius: var(--radius-pill);
       border: 2px solid rgba(139, 92, 246, 0.22);
-      background: rgba(255, 255, 255, 0.94);
-      font-size: 0.88rem;
+      background: rgba(255, 255, 255, 0.96);
+      font-size: 0.86rem;
       font-weight: 600;
       color: var(--ink);
-      transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+      transition: border-color 0.2s, box-shadow 0.2s;
     }
 
     .header-search input:focus {
@@ -328,7 +288,7 @@
       font-size: 0.82rem;
       border: 2px solid transparent;
       box-shadow: var(--shadow-sm);
-      transition: transform 0.15s ease, box-shadow 0.18s ease, background-color 0.18s ease, opacity 0.18s ease;
+      transition: transform 0.15s ease, box-shadow 0.18s ease, background-color 0.18s ease;
       white-space: nowrap;
     }
 
@@ -395,34 +355,30 @@
     .desktop-lbl { display: none; }
 
     /* =====================================================================
-       SPLIT HERO SHOWCASE BANNER (POP-HERITAGE ECO-FESTIVAL)
+       SPLIT HERO SHOWCASE BANNER
        ===================================================================== */
     .hero-section {
-      padding: 24px 0 18px;
+      padding: 22px 0 18px;
     }
 
     .hero-card {
       position: relative;
       border-radius: 30px;
       overflow: hidden;
-      border: 2.5px solid rgba(255, 255, 255, 0.9);
+      border: 2.5px solid rgba(255, 255, 255, 0.92);
       box-shadow: 0 22px 50px -16px rgba(15, 169, 104, 0.24), 0 10px 30px -12px rgba(236, 72, 153, 0.18);
-      background:
-        linear-gradient(135deg, #D8F6FF 0%, #E7FFF2 32%, #FFF9DB 66%, #FFE3F1 100%);
+      background: linear-gradient(135deg, #D8F6FF 0%, #E7FFF2 32%, #FFF9DB 66%, #FFE3F1 100%);
     }
 
-    /* Subtle diagonal woven texture */
     .hero-card::before {
       content: '';
       position: absolute;
       inset: 0;
-      background-image:
-        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 2px, transparent 2px, transparent 14px);
+      background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 2px, transparent 2px, transparent 14px);
       pointer-events: none;
       z-index: 0;
     }
 
-    /* Top decorative kraft-washi tape strip */
     .hero-top-tape {
       position: absolute;
       top: 0;
@@ -446,7 +402,6 @@
       pointer-events: none;
     }
 
-    /* Pure CSS Floating Paper Confetti Dots */
     .confetti-layer {
       position: absolute;
       inset: 0;
@@ -461,7 +416,6 @@
       opacity: 0.72;
     }
 
-    /* Scenic bottom Ninh Bình karst hills & winding turquoise-gold river silhouette */
     .hero-scenic-bottom {
       position: absolute;
       left: 0;
@@ -487,7 +441,7 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 16px;
+      gap: 15px;
     }
 
     .hero-pill-tag {
@@ -496,7 +450,7 @@
       gap: 8px;
       padding: 6px 14px;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.94);
       border: 2px solid rgba(15, 169, 104, 0.28);
       font-weight: 800;
       font-size: 0.8rem;
@@ -513,9 +467,9 @@
     }
 
     .hero-title {
-      font-size: clamp(2.8rem, 6.4vw, 4.5rem);
+      font-size: clamp(2.3rem, 5.2vw, 3.85rem);
       font-weight: 900;
-      line-height: 1.02;
+      line-height: 1.05;
       letter-spacing: -0.03em;
       background: linear-gradient(95deg, var(--emerald) 0%, var(--aqua) 32%, var(--coral) 68%, var(--lotus) 100%);
       -webkit-background-clip: text;
@@ -526,14 +480,16 @@
 
     .hero-subpill {
       display: inline-block;
-      padding: 8px 16px;
+      padding: 10px 16px;
       border-radius: 16px;
-      background: rgba(255, 255, 255, 0.86);
-      border: 1.5px solid rgba(255, 255, 255, 1);
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid #FFFFFF;
       color: var(--ink-soft);
       font-weight: 700;
       font-size: 0.96rem;
+      line-height: 1.5;
       box-shadow: var(--shadow-sm);
+      max-width: 520px;
     }
 
     .hero-cta-row {
@@ -592,8 +548,8 @@
     .craft-mini-badges {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      padding-top: 6px;
+      gap: 9px;
+      padding-top: 4px;
     }
 
     .mini-badge {
@@ -613,7 +569,7 @@
     .mini-badge.mb-bottle { border-color: rgba(0, 180, 216, 0.45); color: var(--aqua-deep); background: #ECFEFF; }
     .mini-badge.mb-tote   { border-color: rgba(236, 72, 153, 0.45); color: #9D174D; background: #FDF2F8; }
 
-    /* Right Column: Student Pinboard 4-Photo Polaroid Collage */
+    /* Right Column: 4-Photo Real Polaroid Collage */
     .polaroid-collage {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -628,16 +584,16 @@
       position: relative;
       background: #FFFFFF;
       border-radius: 14px;
-      padding: 10px 10px 15px;
+      padding: 9px 9px 13px;
       cursor: pointer;
       border: 1.5px solid rgba(255, 255, 255, 0.95);
       transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
     }
 
-    .polaroid[data-slot="0"] { transform: rotate(-4deg);  box-shadow: 0 14px 28px -8px rgba(255, 90, 54, 0.36); z-index: 3; }
-    .polaroid[data-slot="1"] { transform: rotate(3deg);   box-shadow: 0 14px 28px -8px rgba(0, 180, 216, 0.36); z-index: 2; }
-    .polaroid[data-slot="2"] { transform: rotate(2.5deg); box-shadow: 0 14px 28px -8px rgba(255, 183, 3, 0.42); z-index: 2; }
-    .polaroid[data-slot="3"] { transform: rotate(-3deg);  box-shadow: 0 14px 28px -8px rgba(236, 72, 153, 0.36); z-index: 1; }
+    .polaroid[data-slot="0"] { transform: rotate(-3.5deg); box-shadow: 0 14px 28px -8px rgba(236, 72, 153, 0.34); z-index: 3; }
+    .polaroid[data-slot="1"] { transform: rotate(2.8deg);  box-shadow: 0 14px 28px -8px rgba(185, 28, 28, 0.34); z-index: 2; }
+    .polaroid[data-slot="2"] { transform: rotate(2.4deg);  box-shadow: 0 14px 28px -8px rgba(0, 119, 182, 0.36); z-index: 2; }
+    .polaroid[data-slot="3"] { transform: rotate(-2.8deg); box-shadow: 0 14px 28px -8px rgba(251, 133, 0, 0.36); z-index: 1; }
 
     .polaroid:hover {
       transform: rotate(0deg) translateY(-7px) scale(1.04);
@@ -659,79 +615,128 @@
       opacity: 0.92;
     }
 
-    .washi-coral  { background: repeating-linear-gradient(45deg, rgba(255, 90, 54, 0.85) 0 6px, rgba(230, 57, 70, 0.85) 6px 12px); }
-    .washi-aqua   { background: repeating-linear-gradient(-45deg, rgba(0, 180, 216, 0.85) 0 6px, rgba(125, 226, 255, 0.9) 6px 12px); }
-    .washi-sun    { background: repeating-linear-gradient(90deg, rgba(255, 183, 3, 0.88) 0 6px, rgba(251, 133, 0, 0.82) 6px 12px); }
-    .washi-lotus  { background: repeating-linear-gradient(45deg, rgba(236, 72, 153, 0.82) 0 6px, rgba(139, 92, 246, 0.82) 6px 12px); }
+    .washi-lotus  { background: repeating-linear-gradient(45deg, rgba(236, 72, 153, 0.85) 0 6px, rgba(15, 169, 104, 0.82) 6px 12px); }
+    .washi-coral  { background: repeating-linear-gradient(45deg, rgba(185, 28, 28, 0.86) 0 6px, rgba(154, 52, 18, 0.84) 6px 12px); }
+    .washi-aqua   { background: repeating-linear-gradient(-45deg, rgba(0, 180, 216, 0.88) 0 6px, rgba(15, 169, 104, 0.82) 6px 12px); }
+    .washi-sun    { background: repeating-linear-gradient(90deg, rgba(255, 183, 3, 0.9) 0 6px, rgba(251, 133, 0, 0.85) 6px 12px); }
 
     .polaroid-meta {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 9px 3px 0;
+      gap: 6px;
+      padding: 8px 3px 0;
       font-weight: 800;
-      font-size: 0.8rem;
+      font-size: 0.76rem;
+    }
+
+    .polaroid-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--ink);
     }
 
     /* =====================================================================
-       PHOTO FRAME & MISSING-IMAGE CRAFT DROPZONE
+       PHOTO FRAME (1:1 SQUARE GALLERY + 3-PHOTO COMBO COLLAGE)
        ===================================================================== */
     .photo-frame {
       position: relative;
       width: 100%;
-      aspect-ratio: 4 / 5;
+      aspect-ratio: 1 / 1;
       border-radius: 12px;
       overflow: hidden;
       background-color: var(--mat-bg, #F3F4F6);
-      background-image:
-        linear-gradient(45deg, rgba(255,255,255,0.45) 25%, transparent 25%),
-        linear-gradient(-45deg, rgba(255,255,255,0.45) 25%, transparent 25%),
-        linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.45) 75%),
-        linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.45) 75%);
-      background-size: 16px 16px;
-      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
     }
 
     .photo-frame img {
       width: 100%;
       height: 100%;
       display: block;
-      transition: transform 0.28s ease;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover .photo-frame:not(.is-combo) img {
+      transform: scale(1.04);
     }
 
     .photo-frame.is-missing img {
       display: none !important;
     }
 
-    .drop-fallback {
+    /* Combo 3-photo mosaic */
+    .combo-grid {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 5px;
+      padding: 5px;
+      background: linear-gradient(145deg, #FFE4DC 0%, #FEF3C7 50%, #FCE7F3 100%);
+    }
+
+    .combo-tile {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 3px 8px rgba(31, 26, 46, 0.14);
+    }
+
+    .combo-tile.tile-center {
+      grid-column: 1 / 3;
+      width: 54%;
+      justify-self: center;
+    }
+
+    .combo-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 44%;
+    }
+
+    .combo-tile.is-missing img { display: none; }
+    .combo-tile.is-missing::after {
+      content: 'Thiếu ảnh';
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      font-weight: 800;
+      color: var(--ink-soft);
+      background: #F4F1FA;
+    }
+
+    .missing-fallback {
       position: absolute;
       inset: 0;
       display: none;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 7px;
       padding: 12px;
       text-align: center;
-      border: 2.5px dashed var(--accent, var(--aqua));
+      border: 2px dashed var(--accent, var(--aqua));
       border-radius: 12px;
-      background: linear-gradient(155deg, rgba(255, 255, 255, 0.9), var(--mat-bg, #E0F7FF));
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.94), var(--mat-bg, #E0F7FF));
       color: var(--ink);
-      cursor: pointer;
-      transition: background-color 0.2s, transform 0.16s;
     }
 
-    .photo-frame.is-missing .drop-fallback {
+    .photo-frame.is-missing .missing-fallback {
       display: flex;
     }
 
-    .drop-fallback:hover {
-      background: rgba(255, 255, 255, 0.96);
-    }
-
-    .drop-icon-circle {
-      width: 48px;
-      height: 48px;
+    .missing-icon-circle {
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       background: #FFFFFF;
       color: var(--accent, var(--aqua));
@@ -742,31 +747,25 @@
       box-shadow: var(--shadow-sm);
     }
 
-    .drop-title {
-      font-size: 0.8rem;
+    .missing-title {
+      font-size: 0.78rem;
       font-weight: 800;
       color: var(--ink);
     }
 
-    .drop-hint {
+    .missing-hint {
       font-family: var(--font-mono);
-      font-size: 0.65rem;
+      font-size: 0.68rem;
       font-weight: 700;
       padding: 2px 8px;
       border-radius: 6px;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.96);
       color: var(--ink-soft);
       border: 1px solid var(--border);
       max-width: 100%;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
-    }
-
-    .is-dragover {
-      outline: 3.5px solid var(--aqua) !important;
-      outline-offset: 2px;
-      transform: scale(1.03) rotate(0deg) !important;
     }
 
     .card-quick-zoom {
@@ -789,6 +788,152 @@
 
     .product-card:hover .card-quick-zoom,
     .polaroid:hover .card-quick-zoom { opacity: 1; }
+
+    /* =====================================================================
+       SPECIAL COMBO SPOTLIGHT BANNER
+       ===================================================================== */
+    .combo-spotlight {
+      position: relative;
+      margin-bottom: 20px;
+      border-radius: 26px;
+      padding: 18px 20px;
+      background: linear-gradient(125deg, #FFF7ED 0%, #FEF3C7 38%, #FCE7F3 76%, #E0F7FF 100%);
+      border: 2.5px solid #FFB703;
+      box-shadow: 0 14px 32px -12px rgba(251, 133, 0, 0.34);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .combo-spotlight::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, #FF5A36, #FFB703, #EC4899, #0FA968);
+    }
+
+    .combo-trio-preview {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      padding: 6px 0;
+      cursor: pointer;
+    }
+
+    .combo-mini-card {
+      width: 96px;
+      height: 96px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #FFFFFF;
+      padding: 4px;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 10px 20px -8px rgba(31, 26, 46, 0.3);
+      transition: transform 0.24s ease;
+    }
+
+    .combo-mini-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 44%;
+      border-radius: 10px;
+    }
+
+    .combo-mini-card:nth-child(1) { transform: rotate(-7deg); margin-right: -14px; z-index: 1; }
+    .combo-mini-card:nth-child(2) { transform: translateY(-6px) scale(1.06); z-index: 3; }
+    .combo-mini-card:nth-child(3) { transform: rotate(7deg); margin-left: -14px; z-index: 2; }
+    .combo-trio-preview:hover .combo-mini-card:nth-child(1) { transform: rotate(-10deg) translateX(-6px); }
+    .combo-trio-preview:hover .combo-mini-card:nth-child(3) { transform: rotate(10deg) translateX(6px); }
+
+    .combo-spotlight-info {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .combo-tag-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .combo-hot-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #FF5A36, #E63946);
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      box-shadow: 0 4px 10px -2px rgba(230, 57, 70, 0.45);
+    }
+
+    .combo-save-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: #D1FAE5;
+      color: #065F46;
+      border: 1.5px solid #0FA968;
+      font-size: 0.75rem;
+      font-weight: 900;
+    }
+
+    .combo-spotlight-title {
+      font-size: clamp(1.22rem, 2.5vw, 1.55rem);
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.2;
+      cursor: pointer;
+    }
+
+    .combo-spotlight-desc {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    .combo-spotlight-cta {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .combo-price-block {
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .price-old {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--ink-soft);
+      text-decoration: line-through;
+      opacity: 0.78;
+    }
+
+    .combo-price-now {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: #E63946;
+      line-height: 1;
+    }
 
     /* =====================================================================
        CATALOG TOOLBAR & COLOR-CODED CATEGORY CHIPS
@@ -823,7 +968,7 @@
       display: inline-block;
     }
 
-    .photo-status-badge {
+    .count-badge {
       display: inline-flex;
       align-items: center;
       gap: 7px;
@@ -833,14 +978,14 @@
       border: 2px solid rgba(15, 169, 104, 0.35);
       color: var(--emerald-deep);
       font-weight: 800;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       box-shadow: var(--shadow-sm);
     }
 
     .toolbar {
       background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(8px);
-      border: 2px solid rgba(255, 255, 255, 1);
+      border: 2px solid #FFFFFF;
       border-radius: 22px;
       padding: 14px 16px;
       margin-bottom: 24px;
@@ -898,7 +1043,7 @@
     }
 
     /* =====================================================================
-       PRODUCT GRID (12 VIBRANT SIGNATURE CARDS)
+       PRODUCT GRID (SIGNATURE VIBRANT CARDS WITH DESCRIPTIONS)
        ===================================================================== */
     .products-grid {
       display: grid;
@@ -909,18 +1054,22 @@
     .product-card {
       position: relative;
       background: #FFFFFF;
-      border-radius: 20px;
+      border-radius: 22px;
       padding: 14px 12px 14px;
       border: 2px solid rgba(31, 26, 46, 0.08);
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 11px;
       overflow: visible;
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, border-color 0.22s ease;
     }
 
-    /* Curved top accent ribbon bar */
+    .product-card.is-combo-card {
+      border-color: rgba(255, 183, 3, 0.72);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF0 100%);
+    }
+
     .product-card::before {
       content: '';
       position: absolute;
@@ -928,12 +1077,11 @@
       left: 0;
       right: 0;
       height: 7px;
-      border-top-left-radius: 18px;
-      border-top-right-radius: 18px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
       background: linear-gradient(90deg, var(--accent), var(--accent2));
     }
 
-    /* Diagonal corner washi tape */
     .card-corner-tape {
       position: absolute;
       top: -6px;
@@ -942,7 +1090,7 @@
       height: 14px;
       transform: rotate(10deg);
       background: var(--accent);
-      opacity: 0.78;
+      opacity: 0.82;
       border-left: 1.5px dashed rgba(255, 255, 255, 0.8);
       border-right: 1.5px dashed rgba(255, 255, 255, 0.8);
       box-shadow: 0 2px 6px rgba(31, 26, 46, 0.16);
@@ -958,7 +1106,7 @@
 
     .card-media {
       position: relative;
-      cursor: pointer;
+      cursor: zoom-in;
     }
 
     .card-fav-pill {
@@ -996,12 +1144,26 @@
       gap: 4px;
       padding: 4px 10px;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       color: var(--accent);
       border: 1.5px solid var(--accent);
       font-size: 0.7rem;
       font-weight: 800;
       box-shadow: var(--shadow-sm);
+    }
+
+    .card-save-ribbon {
+      position: absolute;
+      bottom: 9px;
+      right: 9px;
+      z-index: 5;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #FF5A36, #E63946);
+      color: #FFFFFF;
+      font-size: 0.7rem;
+      font-weight: 900;
+      box-shadow: 0 4px 10px rgba(230, 57, 70, 0.42);
     }
 
     .card-body {
@@ -1011,42 +1173,70 @@
       flex: 1;
     }
 
+    .card-type {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 0.01em;
+    }
+
     .card-top-row {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 8px;
     }
 
     .card-name {
-      font-size: 1.2rem;
+      font-size: 1.05rem;
       font-weight: 900;
+      line-height: 1.26;
       color: var(--ink);
       cursor: pointer;
     }
 
     .card-name:hover { color: var(--accent); }
 
+    .price-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
     .price-pill {
       display: inline-flex;
       align-items: center;
-      padding: 4px 11px;
+      padding: 4px 10px;
       border-radius: var(--radius-pill);
       background: var(--mat-bg);
       color: var(--accent);
       border: 1.5px solid var(--accent);
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 900;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
-    .card-caption {
-      font-size: 0.8rem;
+    .card-price-old {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--ink-soft);
+      text-decoration: line-through;
+      opacity: 0.8;
+    }
+
+    .card-desc {
+      font-size: 0.82rem;
       font-weight: 600;
       color: var(--ink-soft);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      line-height: 1.46;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .card-actions {
@@ -1054,12 +1244,12 @@
       align-items: center;
       gap: 7px;
       margin-top: auto;
-      padding-top: 6px;
+      padding-top: 8px;
     }
 
     .icon-sq-btn {
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 12px;
       background: var(--mat-bg);
       color: var(--accent);
@@ -1073,34 +1263,14 @@
 
     .icon-sq-btn:hover { transform: scale(1.06); background: #FFFFFF; border-color: var(--accent); }
 
-    .btn-add-grad {
-      flex: 1;
-      height: 38px;
-      border-radius: var(--radius-pill);
-      background: linear-gradient(135deg, var(--accent), var(--accent2));
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 0.84rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      box-shadow: 0 6px 14px -4px var(--glow, rgba(15, 169, 104, 0.42));
-      transition: transform 0.15s, opacity 0.18s;
-    }
-
-    .btn-add-grad:hover { opacity: 0.92; transform: translateY(-1px); }
-    .btn-add-grad:active { transform: scale(0.96); }
-
-    /* Purchase Modal, Seller Contact Card & 3-Tab Manager */
     .btn-buy-now {
       flex: 1;
-      min-height: 42px;
+      min-height: 40px;
       border-radius: var(--radius-pill);
       background: linear-gradient(135deg, #009874 0%, #00A8E8 100%);
       color: #FFFFFF;
       font-weight: 900;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -1112,8 +1282,13 @@
     .btn-buy-now:hover { opacity: 0.94; transform: translateY(-1px); }
     .btn-buy-now:active { transform: scale(0.96); }
 
+    .btn-combo-cta {
+      background: linear-gradient(135deg, #FF5A36 0%, #FFB703 100%);
+      box-shadow: 0 6px 16px -4px rgba(255, 90, 54, 0.46);
+    }
+
     .btn-add-compact {
-      min-height: 42px;
+      min-height: 40px;
       padding: 0 11px;
       border-radius: var(--radius-pill);
       background: var(--mat-bg);
@@ -1131,6 +1306,57 @@
     }
     .btn-add-compact:hover { transform: scale(1.04); border-color: var(--accent); background: #FFFFFF; }
 
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 58px 20px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 2.5px dashed var(--orchid);
+      border-radius: 26px;
+    }
+
+    .empty-state.is-hidden { display: none; }
+
+    /* Included items box in Combo Detail Modal */
+    .combo-includes-box {
+      background: #FFFDF7;
+      border: 2px dashed rgba(255, 183, 3, 0.75);
+      border-radius: 14px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .combo-inc-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #FFFFFF;
+      border-radius: 10px;
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+    }
+
+    .combo-inc-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .combo-inc-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 44%;
+    }
+
+    /* =====================================================================
+       PURCHASE MODAL, SELLER CONTACT CARD & 3-TAB MANAGER
+       ===================================================================== */
     .purchase-item-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
     .purchase-item-row {
       display: flex;
@@ -1141,7 +1367,7 @@
       border: 2px solid rgba(31, 26, 46, 0.08);
       background: #FFFDF9;
     }
-    .purchase-item-thumb { width: 58px; flex-shrink: 0; }
+    .purchase-item-thumb { width: 64px; flex-shrink: 0; }
     .purchase-qty-input {
       width: 44px;
       height: 34px;
@@ -1150,7 +1376,7 @@
       font-weight: 900;
       font-size: 0.92rem;
       background: transparent;
-      -moz-appearance: textfield;
+      appearance: textfield;
     }
     .purchase-qty-input::-webkit-outer-spin-button,
     .purchase-qty-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
@@ -1178,7 +1404,7 @@
       font-weight: 600;
       text-align: center;
       margin-top: 8px;
-      line-height: 1.4;
+      line-height: 1.45;
     }
 
     .seller-card {
@@ -1199,7 +1425,7 @@
       padding-bottom: 10px;
       border-bottom: 2px dashed rgba(0, 152, 116, 0.28);
     }
-    .seller-name { font-size: 1.08rem; font-weight: 900; color: #1F1B24; }
+    .seller-name { font-size: 1.06rem; font-weight: 900; color: #1F1B24; }
     .seller-phone-row {
       display: flex;
       align-items: center;
@@ -1273,6 +1499,36 @@
       box-shadow: var(--shadow-sm);
     }
 
+    .fixed-notice {
+      padding: 11px 14px;
+      border-radius: 14px;
+      background: #E0F7FF;
+      border: 1.5px solid rgba(0, 119, 182, 0.28);
+      color: #005B8A;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .fixed-prod-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fixed-prod-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px;
+      border-radius: 16px;
+      border: 2px solid rgba(31, 26, 46, 0.08);
+      background: #FFFDF9;
+    }
+
+    .fixed-prod-thumb { width: 58px; flex-shrink: 0; }
+
     .order-card {
       background: #FFFDF9;
       border: 2px solid rgba(31, 26, 46, 0.1);
@@ -1304,43 +1560,8 @@
     .st-done      { background: #D1FAE5; color: #065F46; border-color: #009874; }
     .st-cancel    { background: #FFE4E6; color: #9F1239; border-color: #E63946; }
 
-    details.prod-seller-details {
-      margin-top: 8px;
-      padding: 10px 12px;
-      border-radius: 14px;
-      background: #F4F1FA;
-      border: 1.5px dashed rgba(123, 76, 226, 0.35);
-    }
-    details.prod-seller-details summary {
-      font-weight: 800;
-      font-size: 0.82rem;
-      color: #5B21B6;
-      cursor: pointer;
-    }
-
-    @media (max-width: 559px) {
-      .seller-actions-grid { grid-template-columns: 1fr; }
-    }
-    @media print {
-      body > *:not(#purchaseModal) { display: none !important; }
-      #purchaseModal { position: static !important; display: block !important; background: none !important; padding: 0 !important; }
-      #purchaseModal .modal-box { box-shadow: none !important; max-width: 100% !important; max-height: none !important; }
-      .no-print { display: none !important; }
-    }
-
-    /* Empty State */
-    .empty-state {
-      text-align: center;
-      padding: 58px 20px;
-      background: rgba(255, 255, 255, 0.92);
-      border: 2.5px dashed var(--orchid);
-      border-radius: 26px;
-    }
-
-    .empty-state.is-hidden { display: none; }
-
     /* =====================================================================
-       FOOTER (VIBRANT EMERALD -> TEAL -> INDIGO/PLUM GRADIENT)
+       FOOTER
        ===================================================================== */
     .footer-wave {
       width: 100%;
@@ -1368,7 +1589,7 @@
       align-items: center;
       gap: 10px;
       font-weight: 900;
-      font-size: 1.2rem;
+      font-size: 1.15rem;
     }
 
     .footer-links {
@@ -1380,11 +1601,8 @@
     }
 
     .footer-links a {
-      color: rgba(255, 255, 255, 0.9);
+      color: rgba(255, 255, 255, 0.92);
       text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
     }
 
     .footer-links a:hover { color: var(--marigold); }
@@ -1392,11 +1610,11 @@
     .footer-copy {
       font-size: 0.82rem;
       font-weight: 700;
-      color: rgba(255, 255, 255, 0.82);
+      color: rgba(255, 255, 255, 0.85);
     }
 
     /* =====================================================================
-       MODALS, LIGHTBOX, CART DRAWER & FESTIVAL TICKET RECEIPT
+       MODALS, LIGHTBOX, CART DRAWER & TICKET RECEIPT
        ===================================================================== */
     .overlay {
       position: fixed;
@@ -1426,8 +1644,7 @@
       animation: popIn 0.22s ease;
     }
 
-    .modal-box.compact { max-width: 460px; }
-    .modal-box.wide { max-width: 980px; }
+    .modal-box.wide { max-width: 920px; }
 
     @keyframes popIn {
       from { opacity: 0; transform: translateY(14px) scale(0.95); }
@@ -1453,7 +1670,7 @@
     }
 
     .modal-title {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 900;
       display: inline-flex;
       align-items: center;
@@ -1480,23 +1697,21 @@
       flex: 1;
     }
 
-    .modal-footer {
-      padding: 12px 18px;
-      background: #FFFDF7;
-      border-top: 2px dashed rgba(31, 26, 46, 0.12);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-shrink: 0;
-    }
-
-    /* Detail Grid */
     .detail-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 20px;
+    }
+
+    .detail-desc-box {
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #FFFBF0;
+      border: 1.5px solid rgba(255, 183, 3, 0.35);
+      color: var(--ink-soft);
+      font-weight: 600;
+      font-size: 0.92rem;
+      line-height: 1.58;
     }
 
     /* Cart Drawer */
@@ -1549,7 +1764,7 @@
       background: #FFFDF9;
     }
 
-    .cart-thumb { width: 64px; flex-shrink: 0; }
+    .cart-thumb { width: 68px; flex-shrink: 0; }
 
     .qty-stepper {
       display: inline-flex;
@@ -1561,8 +1776,8 @@
     }
 
     .qty-stepper button {
-      width: 28px;
-      height: 28px;
+      width: 30px;
+      height: 30px;
       font-weight: 900;
       display: inline-flex;
       align-items: center;
@@ -1593,9 +1808,7 @@
       text-transform: uppercase;
     }
 
-    .coupon-pulse {
-      animation: couponPulse 0.45s ease;
-    }
+    .coupon-pulse { animation: couponPulse 0.45s ease; }
 
     @keyframes couponPulse {
       0% { transform: scale(1); }
@@ -1603,7 +1816,7 @@
       100% { transform: scale(1); }
     }
 
-    /* Full-Screen Lightbox with Colored Filmstrip */
+    /* Full-Screen Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -1624,6 +1837,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 12px;
       color: #FFFFFF;
     }
 
@@ -1674,8 +1888,8 @@
     }
 
     .lb-thumb {
-      width: 52px;
-      height: 62px;
+      width: 56px;
+      height: 56px;
       border-radius: 10px;
       overflow: hidden;
       flex-shrink: 0;
@@ -1687,71 +1901,6 @@
 
     .lb-thumb img { width: 100%; height: 100%; object-fit: cover; }
     .lb-thumb.is-active { opacity: 1; transform: translateY(-3px); border-color: var(--accent, var(--marigold)); }
-
-    /* Live Product & Photo Framing Manager */
-    .editor-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-    .editor-list {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      max-height: 54vh;
-      overflow-y: auto;
-      padding-right: 4px;
-    }
-
-    .editor-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 10px;
-      border-radius: 14px;
-      border: 2px solid rgba(31, 26, 46, 0.08);
-      background: #FFFDF9;
-      text-align: left;
-      width: 100%;
-    }
-
-    .editor-item.is-selected {
-      background: var(--aqua-soft);
-      border-color: var(--aqua);
-    }
-
-    .reframe-panel {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      padding: 14px;
-      border-radius: 18px;
-      background: #FFFBF0;
-      border: 2px solid rgba(255, 183, 3, 0.35);
-      margin-bottom: 14px;
-    }
-
-    .swatch-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 4px;
-    }
-
-    .swatch-btn {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      border: 2.5px solid #FFFFFF;
-      box-shadow: 0 2px 6px rgba(31, 26, 46, 0.22);
-      transition: transform 0.14s;
-    }
-
-    .swatch-btn.is-selected {
-      transform: scale(1.2);
-      outline: 2.5px solid var(--ink);
-    }
 
     .form-grid-2 {
       display: grid;
@@ -1779,39 +1928,18 @@
 
     .form-input:focus { outline: none; border-color: var(--orchid); }
 
-    .slider-row { margin-bottom: 9px; }
-    .slider-head { display: flex; justify-content: space-between; font-size: 0.76rem; font-weight: 800; margin-bottom: 2px; }
-    input[type="range"] { width: 100%; accent-color: var(--coral); }
-
-    /* Festival Ticket Receipt (Sawtooth / Perforated Edges) */
+    /* Ticket Receipt */
     .ticket-wrap {
       position: relative;
       background: #FFFDF7;
-      border-radius: 8px;
+      border-radius: 12px;
       padding: 20px 16px;
       border-left: 2px dashed rgba(31, 26, 46, 0.18);
       border-right: 2px dashed rgba(31, 26, 46, 0.18);
-      background-image:
-        linear-gradient(135deg, #FFFFFF 50%, transparent 50%),
-        linear-gradient(225deg, #FFFFFF 50%, transparent 50%);
       text-align: center;
       display: flex;
       flex-direction: column;
       gap: 12px;
-    }
-
-    .ticket-seal {
-      width: 58px;
-      height: 58px;
-      margin: 0 auto;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--emerald), var(--coral));
-      color: #FFFFFF;
-      border: 3px dashed #FFFFFF;
-      box-shadow: 0 6px 18px rgba(15, 169, 104, 0.35);
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
     .ticket-code {
@@ -1870,24 +1998,40 @@
       animation: popIn 0.2s ease;
     }
 
-    /* =====================================================================
-       RESPONSIVE BREAKPOINTS (360px -> Wide Desktop)
-       ===================================================================== */
+    /* Print */
+    @media print {
+      body > *:not(#purchaseModal) { display: none !important; }
+      #purchaseModal { position: static !important; display: block !important; background: none !important; padding: 0 !important; }
+      #purchaseModal .modal-box { box-shadow: none !important; max-width: 100% !important; max-height: none !important; }
+      .no-print { display: none !important; }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 559px) {
+      .seller-actions-grid { grid-template-columns: 1fr; }
+      .form-grid-2 { grid-template-columns: 1fr; }
+      .combo-mini-card { width: 82px; height: 82px; }
+    }
+
     @media (min-width: 560px) {
       .container { padding: 0 22px; }
       .desktop-lbl { display: inline; }
       .products-grid { grid-template-columns: repeat(2, 1fr); }
       .detail-grid { grid-template-columns: 1fr 1fr; align-items: start; }
-      .reframe-panel { grid-template-columns: 200px 1fr; align-items: center; }
     }
 
     @media (min-width: 880px) {
       .hero-inner {
         grid-template-columns: 5fr 6.5fr;
-        padding: 42px 38px 78px;
+        padding: 40px 36px 76px;
       }
+      .combo-spotlight {
+        grid-template-columns: auto 1fr auto;
+        padding: 20px 26px;
+        gap: 24px;
+      }
+      .combo-spotlight-cta { align-items: flex-end; }
       .products-grid { grid-template-columns: repeat(3, 1fr); }
-      .editor-grid { grid-template-columns: 240px 1fr; }
     }
 
     @media (min-width: 1180px) {
@@ -1896,26 +2040,21 @@
   </style>
 </head>
 <body>
-  <!-- Full-Bleed Animated Multi-Color Spectrum Ribbon -->
+  <!-- Animated Multi-Color Spectrum Ribbon -->
   <div class="spectrum-ribbon" aria-hidden="true"></div>
-
-  <!-- Hidden File Inputs -->
-  <input id="bulk-file-input" type="file" accept="image/*" multiple class="sr-only" />
-  <input id="single-file-input" type="file" accept="image/*" class="sr-only" />
-  <input id="logo-file-input" type="file" accept="image/*" class="sr-only" />
 
   <!-- Sticky Frosted Glass Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand logo-drop-target" data-logo-drop="1" aria-label="Test">
-        <div class="brand-badge" style="border-radius:50%;">
+      <a href="#top" class="brand" aria-label="ReCraft Ninh Bình">
+        <div class="brand-badge">
           <div class="brand-badge-inner">
-            <img class="school-logo-img sl-lg" data-school-logo alt="Test" />
+            <img class="school-logo-img sl-lg" data-school-logo src="image_52d782.jpg" alt="Logo trường THPT A Hải Hậu" />
           </div>
         </div>
         <div>
-          <div class="brand-title">Test</div>
-          <div class="brand-sub">Test</div>
+          <div class="brand-title">ReCraft Ninh Bình</div>
+          <div class="brand-sub">THPT A Hải Hậu • Tái sinh vật liệu cũ</div>
         </div>
       </a>
 
@@ -1924,41 +2063,34 @@
           <circle cx="11" cy="11" r="8"></circle>
           <path d="m21 21-4.3-4.3"></path>
         </svg>
-        <input id="search-input" type="search" placeholder="Test" aria-label="Test" autocomplete="off" />
+        <input id="search-input" type="search" placeholder="Tìm sản phẩm (túi tote, nhà thờ đổ, cầu ngói, thỏ...)" aria-label="Tìm sản phẩm" autocomplete="off" />
       </div>
 
       <div class="header-actions">
-        <button type="button" class="pill-btn btn-aqua" data-action="bulk-upload" aria-label="Test">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="17 8 12 3 7 8"></polyline>
-            <line x1="12" y1="3" x2="12" y2="15"></line>
+        <button type="button" class="pill-btn btn-violet" data-action="open-editor" aria-label="Quản lý">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line>
           </svg>
-          <span class="desktop-lbl">Test</span>
+          <span class="desktop-lbl">Quản lý</span>
         </button>
 
-        <button type="button" class="pill-btn btn-violet" data-action="open-editor" aria-label="Test">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 20h9"></path>
-            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
-          </svg>
-          <span class="desktop-lbl">Test</span>
-        </button>
-
-        <button id="header-fav-btn" type="button" class="pill-btn btn-fav" data-action="toggle-fav-filter" aria-label="Test">
+        <button id="header-fav-btn" type="button" class="pill-btn btn-fav" data-action="toggle-fav-filter" aria-label="Yêu thích">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
           </svg>
           <span class="badge-num" id="fav-count-badge">0</span>
         </button>
 
-        <button type="button" class="pill-btn btn-cart" data-action="open-cart" aria-label="Test">
+        <button type="button" class="pill-btn btn-cart" data-action="open-cart" aria-label="Giỏ hàng">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <path d="M16 10a4 4 0 0 1-8 0"></path>
           </svg>
-          <span class="desktop-lbl">Test</span>
+          <span class="desktop-lbl">Giỏ hàng</span>
           <span class="badge-num" id="cart-count-badge">0</span>
         </button>
       </div>
@@ -1972,7 +2104,6 @@
         <div class="hero-card">
           <div class="hero-top-tape" aria-hidden="true"></div>
 
-          <!-- Pure CSS Floating Paper Confetti Dots -->
           <div class="confetti-layer" aria-hidden="true">
             <span class="confetti-dot" style="top:14%;left:4%;width:14px;height:14px;background:#0FA968;"></span>
             <span class="confetti-dot" style="top:28%;left:42%;width:18px;height:7px;background:#FFB703;transform:rotate(24deg);"></span>
@@ -1987,47 +2118,42 @@
             <div class="hero-copy">
               <div class="hero-pill-tag">
                 <span class="hero-dot-pulse" aria-hidden="true"></span>
-                <span>Test</span>
+                <span>Dự án khởi nghiệp học sinh • THPT A Hải Hậu</span>
               </div>
-              <h1 class="hero-title">Test</h1>
-              <div class="hero-subpill">Test</div>
+              <h1 class="hero-title">ReCraft Ninh Bình</h1>
+              <div class="hero-subpill">Tái sinh vật liệu cũ – Kể chuyện quê hương qua từng món đồ thủ công xanh được chế tác và vẽ tay tỉ mỉ.</div>
               <div class="hero-cta-row">
                 <a href="#catalog" class="cta-primary">
-                  <span>Test</span>
+                  <span>Khám phá sản phẩm</span>
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14"></path>
                     <path d="m12 5 7 7-7 7"></path>
                   </svg>
                 </a>
-                <button type="button" class="cta-secondary" data-action="bulk-upload">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-                    <circle cx="12" cy="13" r="4"></circle>
-                  </svg>
-                  <span>Test</span>
+                <button type="button" class="cta-secondary" data-action="open-detail" data-id="14">
+                  <span>Xem combo 72.000₫</span>
                 </button>
               </div>
               <div class="craft-mini-badges">
-                <div class="mini-badge mb-carton">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
-                  <span>Test</span>
-                </div>
                 <div class="mini-badge mb-bottle">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
-                  <span>Test</span>
+                  <span>Chai nhựa tái chế</span>
+                </div>
+                <div class="mini-badge mb-carton">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                  <span>Bìa carton tái chế</span>
                 </div>
                 <div class="mini-badge mb-tote">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
-                  <span>Test</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
+                  <span>Túi bao tải vẽ tay</span>
                 </div>
               </div>
             </div>
 
-            <!-- 4-Photo Real Polaroid Collage (test1–test4) -->
+            <!-- 4-Photo Real Polaroid Collage -->
             <div class="polaroid-collage" id="hero-collage"></div>
           </div>
 
-          <!-- Scenic Bottom Paper-Cut Ninh Bình Karst Hills & River Ribbon (Strictly Background Trim) -->
           <svg class="hero-scenic-bottom" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
             <path d="M0 70 Q90 12 190 54 T410 38 T640 58 T870 22 T1090 56 T1200 36 L1200 90 L0 90 Z" fill="rgba(15,169,104,0.22)" />
             <path d="M0 76 Q140 28 290 66 T570 46 T840 68 T1200 44 L1200 90 L0 90 Z" fill="rgba(0,180,216,0.24)" />
@@ -2043,18 +2169,20 @@
         <div class="section-head">
           <h2 class="section-title">
             <span class="title-bar" aria-hidden="true"></span>
-            <span>Test</span>
+            <span>Sản phẩm trưng bày</span>
           </h2>
-          <div class="photo-status-badge">
+          <div class="count-badge">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
               <circle cx="8.5" cy="8.5" r="1.5"></circle>
               <polyline points="21 15 16 10 5 21"></polyline>
             </svg>
-            <span id="photo-count-status">4/12</span>
-            <span>Test</span>
+            <span id="product-count-status">14 sản phẩm</span>
           </div>
         </div>
+
+        <!-- Special Combo Spotlight Banner -->
+        <div id="combo-spotlight-wrap"></div>
 
         <div class="toolbar">
           <div class="cat-bar" id="category-bar"></div>
@@ -2063,10 +2191,10 @@
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
                 <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
               </svg>
-              <select id="sort-select" aria-label="Test">
-                <option value="default">Test</option>
-                <option value="price-asc">Test ↑</option>
-                <option value="price-desc">Test ↓</option>
+              <select id="sort-select" aria-label="Sắp xếp sản phẩm">
+                <option value="default">Mặc định</option>
+                <option value="price-asc">Giá thấp → cao</option>
+                <option value="price-desc">Giá cao → thấp</option>
               </select>
             </div>
           </div>
@@ -2075,67 +2203,67 @@
         <div class="products-grid" id="products-grid"></div>
 
         <div class="empty-state is-hidden" id="empty-state">
-          <h3 style="font-size:1.3rem;margin-bottom:6px;">Test</h3>
-          <p style="color:var(--ink-soft);margin-bottom:16px;font-weight:600;">Test</p>
+          <h3 style="font-size:1.25rem;margin-bottom:6px;">Không tìm thấy sản phẩm</h3>
+          <p style="color:var(--ink-soft);margin-bottom:16px;font-weight:600;">Thử đổi từ khóa tìm kiếm hoặc chọn danh mục khác nhé.</p>
           <button type="button" class="cta-primary" data-action="reset-filters">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
-            <span>Test</span>
+            <span>Xem tất cả</span>
           </button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Scalloped Wavy SVG Divider into Deep Vibrant Footer -->
+  <!-- Scalloped Wavy SVG Divider into Footer -->
   <svg class="footer-wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 30 Q75 0 150 30 T300 30 T450 30 T600 30 T750 30 T900 30 T1050 30 T1200 30 L1200 60 L0 60 Z" fill="#0B6E4F" />
   </svg>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img class="school-logo-img sl-md" data-school-logo alt="Test" />
-        <span>Test</span>
+        <img class="school-logo-img sl-md" data-school-logo src="image_52d782.jpg" alt="Logo trường THPT A Hải Hậu" />
+        <span>ReCraft Ninh Bình</span>
       </div>
       <div class="footer-links">
-        <a href="#top">Test</a>
-        <a href="#catalog">Test</a>
-        <a href="#catalog">Test</a>
+        <a href="#top">Trang chủ</a>
+        <a href="#catalog">Sản phẩm</a>
+        <a href="#catalog" data-action="open-cart">Giỏ hàng</a>
       </div>
-      <div class="footer-copy">2026 Test</div>
+      <div class="footer-copy">© 2026 ReCraft Ninh Bình • Trường THPT A Hải Hậu</div>
     </div>
   </footer>
 
   <!-- Shopping Cart Drawer -->
   <div id="cart-backdrop" class="drawer-backdrop" data-action="close-cart"></div>
-  <aside id="cart-drawer" class="cart-drawer" aria-label="Test">
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Giỏ hàng">
     <div class="modal-top-strip" aria-hidden="true"></div>
     <div class="modal-header">
       <h3 class="modal-title">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
-        <span>Test</span>
+        <span>Giỏ hàng của bạn</span>
       </h3>
-      <button type="button" class="close-btn" data-action="close-cart" aria-label="Test">
+      <button type="button" class="close-btn" data-action="close-cart" aria-label="Đóng">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
       </button>
     </div>
     <div class="cart-items" id="cart-items"></div>
     <div class="cart-footer">
       <div class="coupon-row">
-        <input id="coupon-input" type="text" placeholder="Test" aria-label="Test" autocomplete="off" />
+        <input id="coupon-input" type="text" placeholder="Mã giảm giá (VD: RECRAFT10)" aria-label="Mã giảm giá" autocomplete="off" />
         <button type="button" class="pill-btn btn-violet" data-action="apply-coupon">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"></path></svg>
-          <span>Test</span>
+          <span>Áp dụng</span>
         </button>
       </div>
       <div id="coupon-msg" style="font-size:0.78rem;font-weight:800;min-height:18px;"></div>
       <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:700;color:var(--ink-soft);">
-        <span>Test</span><span id="cart-subtotal">0₫</span>
+        <span>Tạm tính</span><span id="cart-subtotal">0₫</span>
       </div>
       <div style="display:flex;justify-content:space-between;font-size:0.86rem;font-weight:800;color:var(--coral-deep);">
-        <span>Test (<span id="cart-disc-pct">0%</span>)</span><span id="cart-discount">-0₫</span>
+        <span>Giảm giá (<span id="cart-disc-pct">0%</span>)</span><span id="cart-discount">-0₫</span>
       </div>
       <div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:6px;border-top:2px dashed rgba(31,26,46,0.14);">
-        <strong style="font-size:1rem;">Test</strong>
+        <strong style="font-size:1rem;">Tổng cộng</strong>
         <strong id="cart-total" style="font-size:1.38rem;color:var(--emerald-deep);">0₫</strong>
       </div>
       <button type="button" id="checkout-btn" class="cta-primary" style="width:100%;" data-action="open-checkout">
@@ -2145,8 +2273,8 @@
     </div>
   </aside>
 
-  <!-- Live Product, Seller & Orders Manager Modal (3 Tabs) -->
-  <div id="editor-overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Quản lý">
+  <!-- Manager Modal (Read-only Fixed Catalog, Seller Info & Orders) -->
+  <div id="editor-overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Quản lý gian hàng">
     <div class="modal-box wide">
       <div class="modal-top-strip" aria-hidden="true"></div>
       <div class="modal-header">
@@ -2160,26 +2288,10 @@
       </div>
       <div class="mgr-tabs" id="mgr-tabs" role="tablist"></div>
       <div class="modal-body" id="editor-body"></div>
-      <div class="modal-footer" id="editor-footer">
-        <button type="button" class="pill-btn btn-cart" data-action="editor-add">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>
-          <span>Thêm sản phẩm</span>
-        </button>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="pill-btn btn-soft" data-action="editor-reset">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
-            <span>Khôi phục mặc định</span>
-          </button>
-          <button type="button" class="cta-primary" style="padding:8px 18px;font-size:0.84rem;" data-action="close-editor">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"></path></svg>
-            <span>Xong</span>
-          </button>
-        </div>
-      </div>
     </div>
   </div>
 
-  <!-- Realistic Direct Purchase & Seller Contact Modal -->
+  <!-- Direct Purchase & Seller Contact Modal -->
   <div id="purchaseModal" class="overlay" role="dialog" aria-modal="true" aria-label="Mua hàng">
     <div class="modal-box">
       <div class="modal-top-strip" aria-hidden="true"></div>
@@ -2198,7 +2310,7 @@
     <div class="modal-box">
       <div class="modal-top-strip" aria-hidden="true"></div>
       <div class="modal-header">
-        <h3 class="modal-title" id="detail-title">Test</h3>
+        <h3 class="modal-title" id="detail-title">Chi tiết sản phẩm</h3>
         <button type="button" class="close-btn" data-action="close-detail" aria-label="Đóng">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
         </button>
@@ -2207,40 +2319,23 @@
     </div>
   </div>
 
-  <!-- Festival Ticket Receipt Modal -->
-  <div id="checkout-overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Test">
-    <div class="modal-box compact">
-      <div class="modal-top-strip" aria-hidden="true"></div>
-      <div class="modal-header">
-        <h3 class="modal-title">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
-          <span>Test</span>
-        </h3>
-        <button type="button" class="close-btn no-print" data-action="close-checkout" aria-label="Test">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
-        </button>
-      </div>
-      <div class="modal-body" id="checkout-body"></div>
-    </div>
-  </div>
-
-  <!-- Full-Screen Lightbox with Thumbnail Filmstrip -->
-  <div id="lightbox-overlay" class="lightbox" role="dialog" aria-modal="true" aria-label="Test">
+  <!-- Full-Screen Lightbox -->
+  <div id="lightbox-overlay" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
     <div class="lightbox-top">
-      <div style="display:flex;align-items:center;gap:10px;font-weight:800;">
-        <span id="lb-name">Test</span>
+      <div style="display:flex;align-items:center;gap:10px;font-weight:800;flex-wrap:wrap;">
+        <span id="lb-name"></span>
         <span id="lb-price" style="color:var(--marigold);">0₫</span>
       </div>
-      <button type="button" class="close-btn" style="background:rgba(255,255,255,0.2);color:#FFFFFF;" data-action="close-lightbox" aria-label="Test">
+      <button type="button" class="close-btn" style="background:rgba(255,255,255,0.2);color:#FFFFFF;" data-action="close-lightbox" aria-label="Đóng">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
       </button>
     </div>
     <div class="lightbox-stage">
-      <button type="button" class="lb-nav lb-prev" data-action="lb-prev" aria-label="Test">
+      <button type="button" class="lb-nav lb-prev" data-action="lb-prev" aria-label="Ảnh trước">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="15 18 9 12 15 6"></polyline></svg>
       </button>
-      <img id="lb-img" src="" alt="Test" />
-      <button type="button" class="lb-nav lb-next" data-action="lb-next" aria-label="Test">
+      <img id="lb-img" src="" alt="" />
+      <button type="button" class="lb-nav lb-next" data-action="lb-next" aria-label="Ảnh sau">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="9 18 15 12 9 6"></polyline></svg>
       </button>
     </div>
@@ -2254,12 +2349,9 @@
     (function () {
       'use strict';
 
-      var META_KEY = 'recraft_vibrant_meta_v2';
+      var USER_KEY = 'recraft_user_state_v3';
       var SELLER_KEY = 'recraft_seller_v1';
       var ORDERS_KEY = 'recraft_orders_v1';
-      var IDB_NAME = 'recraft_photo_gallery_v1';
-      var IDB_STORE = 'photos';
-      var LOGO_KEY = 'school_logo';
       var DEFAULT_LOGO_FILE = 'image_52d782.jpg';
 
       var DEFAULT_SCHOOL_LOGO_SVG_DATAURL = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(
@@ -2284,26 +2376,192 @@
         '</svg>'
       );
 
-      var THEMES = [
-        { accent: '#D97736', accent2: '#E63946', mat: '#FFF1E6', glow: 'rgba(217,119,54,0.38)' },
-        { accent: '#EC4899', accent2: '#FB8500', mat: '#FDF2F8', glow: 'rgba(236,72,153,0.36)' },
-        { accent: '#00B4D8', accent2: '#8B5CF6', mat: '#E0F7FF', glow: 'rgba(0,180,216,0.36)' },
-        { accent: '#8B5CF6', accent2: '#EC4899', mat: '#F3E8FF', glow: 'rgba(139,92,246,0.36)' },
-        { accent: '#0FA968', accent2: '#00B4D8', mat: '#DCFCE7', glow: 'rgba(15,169,104,0.36)' },
-        { accent: '#FF5A36', accent2: '#FFB703', mat: '#FFEDD5', glow: 'rgba(255,90,54,0.38)' },
-        { accent: '#0077B6', accent2: '#0FA968', mat: '#E0F2FE', glow: 'rgba(0,119,182,0.34)' },
-        { accent: '#65A30D', accent2: '#0FA968', mat: '#ECFCCB', glow: 'rgba(101,163,13,0.36)' },
-        { accent: '#DB2777', accent2: '#8B5CF6', mat: '#FCE7F3', glow: 'rgba(219,39,119,0.36)' },
-        { accent: '#FB8500', accent2: '#EC4899', mat: '#FEF3C7', glow: 'rgba(251,133,0,0.38)' },
-        { accent: '#0D9488', accent2: '#00B4D8', mat: '#CCFBF1', glow: 'rgba(13,148,136,0.36)' },
-        { accent: '#9A3412', accent2: '#D97736', mat: '#FFEDD5', glow: 'rgba(154,52,18,0.36)' }
+      /* =====================================================================
+         DANH SÁCH SẢN PHẨM CỐ ĐỊNH TRONG CODE (13 sản phẩm lẻ + 1 combo)
+         Đặt toàn bộ file ảnh tương ứng ngang hàng với index.html khi xuất bản.
+         ===================================================================== */
+      var FIXED_PRODUCTS = [
+        {
+          id: 1,
+          type: 'Ống cắm bút / Lọ hoa',
+          name: 'Thỏ Trắng Mộng Mơ',
+          cat: 'bottle',
+          price: 30000,
+          desc: 'Nét vẽ tối giản đầy tinh tế trên nền nhựa tái chế trắng muốt, tạo điểm nhấn nhẹ nhàng và thanh lịch cho bàn làm việc hoặc kệ sách.',
+          image: 'image_2f14ee.jpg',
+          posX: 50,
+          posY: 46,
+          theme: { accent: '#EC4899', accent2: '#0FA968', mat: '#FDF2F8', glow: 'rgba(236,72,153,0.34)' }
+        },
+        {
+          id: 2,
+          type: 'Ống cắm bút / Lọ hoa',
+          name: 'Cáo Cam Híp Mắt',
+          cat: 'bottle',
+          price: 25000,
+          desc: 'Khuấy động cảm hứng sáng tạo với sắc cam rực rỡ cùng nụ cười tít mắt đáng yêu, giúp góc nhỏ của bạn luôn tràn đầy sức sống xanh.',
+          image: 'image_2f14eb.jpg',
+          posX: 50,
+          posY: 50,
+          theme: { accent: '#FB8500', accent2: '#FF5A36', mat: '#FFF7ED', glow: 'rgba(251,133,0,0.36)' }
+        },
+        {
+          id: 3,
+          type: 'Ống cắm bút / Lọ hoa',
+          name: 'Gấu Nâu Nháy Mắt',
+          cat: 'bottle',
+          price: 25000,
+          desc: 'Biến rác thải nhựa thành người bạn đồng hành nhí nhảnh, mang lại năng lượng tích cực và sự ngăn nắp cho góc học tập của bạn mỗi ngày.',
+          image: 'image_2f14d2.jpg',
+          posX: 50,
+          posY: 46,
+          theme: { accent: '#9F3E4D', accent2: '#D97736', mat: '#FFF1F2', glow: 'rgba(159,62,77,0.34)' }
+        },
+        {
+          id: 4,
+          type: 'Mô hình trang trí',
+          name: 'Ngọn Hải Đăng Ký Ức',
+          cat: 'carton',
+          price: 70000,
+          desc: 'Thắp sáng không gian làm việc với biểu tượng của sự kiên định và khát vọng vươn xa, được chế tác thủ công hoàn toàn từ bìa carton tái chế.',
+          image: 'image_2f1031.jpg',
+          posX: 50,
+          posY: 48,
+          theme: { accent: '#B91C1C', accent2: '#9A3412', mat: '#FEF2F2', glow: 'rgba(185,28,28,0.34)' }
+        },
+        {
+          id: 5,
+          type: 'Túi Tote',
+          name: 'Dấu Ấn Nhà Thờ Đổ – Kiểu 1',
+          cat: 'tote',
+          price: 82000,
+          desc: 'Túi tote may từ bao tải dứa tái chế bền chắc, chống thấm nước nhẹ, vẽ tay họa tiết Nhà thờ đổ Hải Hậu thích hợp đựng sách vở, laptop đi học hoặc đi dạo phố.',
+          image: 'image_2eaf39.jpg',
+          posX: 50,
+          posY: 52,
+          theme: { accent: '#0077B6', accent2: '#D97736', mat: '#E0F7FF', glow: 'rgba(0,119,182,0.34)' }
+        },
+        {
+          id: 6,
+          type: 'Túi Tote',
+          name: 'Dấu Ấn Nhà Thờ Đổ – Kiểu 2',
+          cat: 'tote',
+          price: 82000,
+          desc: 'Túi tote may từ bao tải dứa tái chế bền chắc, chống thấm nước nhẹ, vẽ tay họa tiết Nhà thờ đổ Hải Hậu thích hợp đựng sách vở, laptop đi học hoặc đi dạo phố.',
+          image: 'image_2e9bf6.jpg',
+          posX: 50,
+          posY: 52,
+          theme: { accent: '#0284C7', accent2: '#0FA968', mat: '#EFF6FF', glow: 'rgba(2,132,199,0.34)' }
+        },
+        {
+          id: 7,
+          type: 'Túi Tote',
+          name: 'Hoàng Hôn Bến Nước',
+          cat: 'tote',
+          price: 73000,
+          desc: 'Chiếc túi xách tái chế từ bao tải dứa siêu nhẹ, chịu lực tốt với nét vẽ tay cảnh thuyền nan và khóm tre yên bình, tiện dụng khi đi chợ, đi chơi hoặc đựng đồ cá nhân.',
+          image: 'image_2e9912.jpg',
+          posX: 50,
+          posY: 52,
+          theme: { accent: '#E67E22', accent2: '#00B4D8', mat: '#FFF7ED', glow: 'rgba(230,126,34,0.34)' }
+        },
+        {
+          id: 8,
+          type: 'Túi Tote',
+          name: 'Rực Rỡ Hướng Dương',
+          cat: 'tote',
+          price: 73000,
+          desc: 'Túi tote dáng rộng làm từ bao tải dứa tái chế thân thiện môi trường, nổi bật với cụm hoa hướng dương vẽ tay tươi tắn giúp đựng vừa khổ giấy A4, đồ dùng học tập hay đi mua sắm.',
+          image: 'image_2e98ad.jpg',
+          posX: 50,
+          posY: 52,
+          theme: { accent: '#D97706', accent2: '#0FA968', mat: '#FEF3C7', glow: 'rgba(217,119,6,0.34)' }
+        },
+        {
+          id: 9,
+          type: 'Túi Tote',
+          name: 'Sắc Hoa Cánh Bướm',
+          cat: 'tote',
+          price: 73000,
+          desc: 'Túi xách tái chế từ bao tải dứa có khóa kéo miệng an toàn, trang trí họa tiết hoa bướm vẽ tay thủ công, phù hợp mang theo tài liệu, ví tiền và phụ kiện hằng ngày.',
+          image: 'image_2e9838.jpg',
+          posX: 50,
+          posY: 52,
+          theme: { accent: '#8B5CF6', accent2: '#FB8500', mat: '#F5F3FF', glow: 'rgba(139,92,246,0.34)' }
+        },
+        {
+          id: 10,
+          type: 'Túi Tote',
+          name: 'Cánh Đồng Chuồn Chuồn',
+          cat: 'tote',
+          price: 73000,
+          desc: 'Túi tote tái chế từ bao tải dứa được vẽ phủ kín mặt với bức tranh đồng cỏ và chuồn chuồn xanh sinh động, bền bỉ để đựng sách vở, hộp cơm hoặc đồ dã ngoại.',
+          image: 'image_2e4619.jpg',
+          posX: 50,
+          posY: 52,
+          theme: { accent: '#0FA968', accent2: '#00B4D8', mat: '#D1FAE5', glow: 'rgba(15,169,104,0.34)' }
+        },
+        {
+          id: 11,
+          type: 'Túi Tote',
+          name: 'Nét Xưa Cầu Ngói – Kiểu 1',
+          cat: 'tote',
+          price: 78000,
+          desc: 'Túi tote tái chế từ bao tải dứa dày dặn, khắc họa hình ảnh Cầu Ngói cổ kính bên rặng phượng vĩ bằng màu vẽ thủ công bền đẹp, lý tưởng làm túi đựng đồ hằng ngày hoặc quà tặng lưu niệm địa phương.',
+          image: 'image_2e4257.jpg',
+          posX: 50,
+          posY: 54,
+          theme: { accent: '#EA580C', accent2: '#FFB703', mat: '#FFEDD5', glow: 'rgba(234,88,12,0.34)' }
+        },
+        {
+          id: 12,
+          type: 'Túi Tote',
+          name: 'Nét Xưa Cầu Ngói – Kiểu 2',
+          cat: 'tote',
+          price: 78000,
+          desc: 'Túi tote tái chế từ bao tải dứa dày dặn, khắc họa hình ảnh Cầu Ngói cổ kính bên rặng phượng vĩ bằng màu vẽ thủ công bền đẹp, lý tưởng làm túi đựng đồ hằng ngày hoặc quà tặng lưu niệm địa phương.',
+          image: 'image_2e423e.jpg',
+          posX: 50,
+          posY: 54,
+          theme: { accent: '#C2410C', accent2: '#00B4D8', mat: '#FFF7ED', glow: 'rgba(194,65,12,0.34)' }
+        },
+        {
+          id: 13,
+          type: 'Chậu cây tái chế',
+          name: 'Giỏ 2 tầng',
+          cat: 'bottle',
+          price: 45000,
+          desc: 'Chậu cây treo tường 2 tầng làm từ chai nhựa lớn tái chế kết hợp dây thừng đay chịu lực, giúp tối ưu không gian ban công hay cửa sổ để trồng cây dây leo và hoa nhỏ.',
+          image: 'image_2e41da.jpg',
+          posX: 50,
+          posY: 56,
+          theme: { accent: '#096A43', accent2: '#84CC16', mat: '#ECFDF5', glow: 'rgba(9,106,67,0.34)' }
+        },
+        {
+          id: 14,
+          type: 'Combo đặc biệt',
+          name: 'Combo Lọ Hoa 3 Con Vật',
+          cat: 'combo',
+          price: 72000,
+          originalPrice: 80000,
+          isCombo: true,
+          comboItemIds: [1, 2, 3],
+          comboImages: ['image_2f14ee.jpg', 'image_2f14eb.jpg', 'image_2f14d2.jpg'],
+          desc: 'Trọn bộ 3 ống cắm bút / lọ hoa tái chế gồm Thỏ Trắng Mộng Mơ, Cáo Cam Híp Mắt và Gấu Nâu Nháy Mắt. Tổng giá lẻ 80.000₫, mua combo tiết kiệm ngay 8.000₫ (-10%).',
+          image: 'image_2f14ee.jpg',
+          posX: 50,
+          posY: 46,
+          theme: { accent: '#E63946', accent2: '#FFB703', mat: '#FEF3C7', glow: 'rgba(255,90,54,0.38)' }
+        }
       ];
 
+      var HERO_SHOWCASE_IDS = [1, 4, 5, 11];
+
       var DEFAULT_SELLER = {
-        name: 'Nguyễn Văn A (Mẫu)',
-        phone: '086 797 6269',
-        zalo: '086 797 6269',
-        facebook: 'None',
+        name: 'Nguyễn Minh Anh (Mẫu - sửa trong Quản lý)',
+        phone: '0912 345 678',
+        zalo: '0912 345 678',
+        facebook: '',
         email: 'recraft.haihau@example.com',
         location: 'Trường THPT A Hải Hậu, Ninh Bình',
         hours: '07:00 – 21:00 hàng ngày',
@@ -2317,126 +2575,31 @@
         { value: 'Đã hủy', cls: 'st-cancel' }
       ];
 
+      var CATS = {
+        all:    { label: 'Tất cả',             bg: 'linear-gradient(90deg,#0FA968,#00B4D8,#EC4899)', soft: '#F4F1FA', color: '#1F1A2E', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>' },
+        combo:  { label: 'Combo ưu đãi',       bg: 'linear-gradient(135deg,#FF5A36,#FFB703)',       soft: '#FEF3C7', color: '#B45309', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>' },
+        tote:   { label: 'Túi Tote vẽ tay',    bg: '#EC4899',                                       soft: '#FCE7F3', color: '#9D174D', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line></svg>' },
+        bottle: { label: 'Chai nhựa tái chế',  bg: '#00B4D8',                                       soft: '#E0F7FF', color: '#0077B6', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>' },
+        carton: { label: 'Mô hình carton',     bg: '#D97736',                                       soft: '#FFEDD5', color: '#9A3412', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>' },
+        mix:    { label: 'Sản phẩm khác',      bg: '#0FA968',                                       soft: '#D1FAE5', color: '#096A43', icon: '<img class="school-logo-img sl-xs" data-school-logo src="image_52d782.jpg" alt="THPT A Hải Hậu" />' }
+      };
+
+      var WASHI_CLASSES = ['washi-lotus', 'washi-coral', 'washi-aqua', 'washi-sun'];
+
       var ICONS = {
         camera: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>',
         eye: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>',
         bag: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>',
-        edit: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>',
         heart: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>',
         heartFill: '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>',
-        star: '<img class="school-logo-img sl-xs" data-school-logo src="' + escHtml(DEFAULT_LOGO_FILE) + '" alt="Test" />',
         trash: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path></svg>',
         zoom: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>',
-        upload: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>',
         check: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"></path></svg>',
         copy: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>'
       };
 
-      var CATS = {
-        all:    { bg: 'linear-gradient(90deg,#0FA968,#00B4D8,#EC4899)', soft: '#F4F1FA', color: '#1F1A2E', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>' },
-        carton: { bg: '#D97736', soft: '#FFEDD5', color: '#9A3412', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>' },
-        bottle: { bg: '#00B4D8', soft: '#E0F7FF', color: '#0077B6', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>' },
-        tote:   { bg: '#EC4899', soft: '#FCE7F3', color: '#9D174D', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line></svg>' },
-        mix:    { bg: '#0FA968', soft: '#D1FAE5', color: '#096A43', icon: '<img class="school-logo-img sl-xs" data-school-logo src="' + escHtml(DEFAULT_LOGO_FILE) + '" alt="Test" />' }
-      };
-
-      var WASHI_CLASSES = ['washi-coral', 'washi-aqua', 'washi-sun', 'washi-lotus'];
-
-      var DEFAULT_PRODUCTS = [
-        { id: 1,  name: 'test1',  cat: 'carton', price: 120000, themeIdx: 0,  defaultSrc: 'image_53b959.jpg', fit: 'cover', posX: 50, posY: 48, zoom: 1, rotate: 0 },
-        { id: 2,  name: 'test2',  cat: 'tote',   price: 95000,  themeIdx: 1,  defaultSrc: 'image_53c457.jpg', fit: 'cover', posX: 50, posY: 54, zoom: 1, rotate: 0 },
-        { id: 3,  name: 'test3',  cat: 'tote',   price: 85000,  themeIdx: 2,  defaultSrc: 'image_53c437.jpg', fit: 'cover', posX: 50, posY: 54, zoom: 1, rotate: 0 },
-        { id: 4,  name: 'test4',  cat: 'tote',   price: 90000,  themeIdx: 3,  defaultSrc: 'image_53c418.jpg', fit: 'cover', posX: 50, posY: 54, zoom: 1, rotate: 0 },
-        { id: 5,  name: 'test5',  cat: 'bottle', price: 55000,  themeIdx: 4,  defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 6,  name: 'test6',  cat: 'carton', price: 110000, themeIdx: 5,  defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 7,  name: 'test7',  cat: 'mix',    price: 75000,  themeIdx: 6,  defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 8,  name: 'test8',  cat: 'bottle', price: 45000,  themeIdx: 7,  defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 9,  name: 'test9',  cat: 'tote',   price: 88000,  themeIdx: 8,  defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 10, name: 'test10', cat: 'mix',    price: 68000,  themeIdx: 9,  defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 11, name: 'test11', cat: 'bottle', price: 52000,  themeIdx: 10, defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 },
-        { id: 12, name: 'test12', cat: 'carton', price: 115000, themeIdx: 11, defaultSrc: '',                 fit: 'cover', posX: 50, posY: 50, zoom: 1, rotate: 0 }
-      ];
-
       /* =====================================================================
-         SAFE INDEXEDDB + IN-MEMORY FALLBACK MAP
-         ===================================================================== */
-      var photoMap = new Map();
-      var dbPromise = null;
-
-      function getDB() {
-        if (dbPromise) return dbPromise;
-        dbPromise = new Promise(function (resolve) {
-          try {
-            if (!window.indexedDB) { resolve(null); return; }
-            var req = window.indexedDB.open(IDB_NAME, 1);
-            req.onupgradeneeded = function (e) {
-              try {
-                var db = e.target.result;
-                if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
-              } catch (err) { /* ignore */ }
-            };
-            req.onsuccess = function (e) { resolve(e.target.result); };
-            req.onerror = function () { resolve(null); };
-          } catch (err) { resolve(null); }
-        });
-        return dbPromise;
-      }
-
-      function setStoredPhoto(id, dataUrl) {
-        var key = String(id);
-        if (dataUrl) photoMap.set(key, dataUrl);
-        else photoMap.delete(key);
-
-        return getDB().then(function (db) {
-          if (!db) return;
-          return new Promise(function (resolve) {
-            try {
-              var tx = db.transaction(IDB_STORE, 'readwrite');
-              var st = tx.objectStore(IDB_STORE);
-              if (dataUrl) st.put(dataUrl, key);
-              else st.delete(key);
-              tx.oncomplete = resolve;
-              tx.onerror = resolve;
-            } catch (err) { resolve(); }
-          });
-        });
-      }
-
-      function loadStoredPhotos() {
-        return getDB().then(function (db) {
-          if (!db) return;
-          return new Promise(function (resolve) {
-            try {
-              var tx = db.transaction(IDB_STORE, 'readonly');
-              var req = tx.objectStore(IDB_STORE).openCursor();
-              req.onsuccess = function (e) {
-                var cur = e.target.result;
-                if (cur) { photoMap.set(String(cur.key), cur.value); cur.continue(); }
-                else resolve();
-              };
-              req.onerror = resolve;
-            } catch (err) { resolve(); }
-          });
-        });
-      }
-
-      function clearStoredPhotos() {
-        photoMap.clear();
-        return getDB().then(function (db) {
-          if (!db) return;
-          return new Promise(function (resolve) {
-            try {
-              var tx = db.transaction(IDB_STORE, 'readwrite');
-              tx.objectStore(IDB_STORE).clear();
-              tx.oncomplete = resolve;
-              tx.onerror = resolve;
-            } catch (err) { resolve(); }
-          });
-        });
-      }
-
-      /* =====================================================================
-         UTILITIES & STATE
+         UTILITIES
          ===================================================================== */
       function escHtml(s) {
         return String(s == null ? '' : s)
@@ -2454,56 +2617,16 @@
         catch (err) { return Math.round(v) + '₫'; }
       }
 
-      function cloneDefaults() {
-        return DEFAULT_PRODUCTS.map(function (p) { return Object.assign({}, p); });
+      function fullTitleOf(p) {
+        if (p.isCombo) return p.name;
+        return p.type ? (p.type + ' "' + p.name + '"') : p.name;
       }
 
-      function loadMeta() {
-        try {
-          var raw = window.localStorage.getItem(META_KEY);
-          if (!raw) return null;
-          var obj = JSON.parse(raw);
-          return (obj && typeof obj === 'object') ? obj : null;
-        } catch (err) { return null; }
-      }
-
-      function loadSeller() {
-        try {
-          var raw = window.localStorage.getItem(SELLER_KEY);
-          if (!raw) return Object.assign({}, DEFAULT_SELLER);
-          var obj = JSON.parse(raw);
-          return (obj && typeof obj === 'object') ? Object.assign({}, DEFAULT_SELLER, obj) : Object.assign({}, DEFAULT_SELLER);
-        } catch (err) { return Object.assign({}, DEFAULT_SELLER); }
-      }
-
-      function saveSeller() {
-        try { window.localStorage.setItem(SELLER_KEY, JSON.stringify(state.seller)); }
-        catch (err) { /* ignore */ }
-      }
-
-      function loadOrders() {
-        try {
-          var raw = window.localStorage.getItem(ORDERS_KEY);
-          if (!raw) return [];
-          var arr = JSON.parse(raw);
-          return Array.isArray(arr) ? arr : [];
-        } catch (err) { return []; }
-      }
-
-      function saveOrders() {
-        try { window.localStorage.setItem(ORDERS_KEY, JSON.stringify(state.orders)); }
-        catch (err) { /* ignore */ }
-      }
-
-      function digitsOnly(str) {
-        return String(str || '').replace(/[^\d]/g, '');
-      }
+      function digitsOnly(str) { return String(str || '').replace(/[^\d]/g, ''); }
 
       function normalizeVnPhone(raw) {
         var cleaned = String(raw || '').trim().replace(/[\s.\-()]/g, '');
-        if (/^\+84[0-9]{9,10}$/.test(cleaned)) {
-          return '0' + cleaned.slice(3);
-        }
+        if (/^\+84[0-9]{9,10}$/.test(cleaned)) return '0' + cleaned.slice(3);
         return cleaned;
       }
 
@@ -2515,9 +2638,7 @@
 
       function sanitizeHttpUrl(url) {
         var u = String(url || '').trim();
-        if (!u) return '';
-        if (/^https?:\/\//i.test(u)) return u;
-        return '';
+        return /^https?:\/\//i.test(u) ? u : '';
       }
 
       function getZaloUrl(zaloVal, fallbackPhone) {
@@ -2528,24 +2649,9 @@
         return d ? ('https://zalo.me/' + d) : '';
       }
 
-      function getEffectiveSeller(items) {
-        if (items && items.length === 1) {
-          var p = getProduct(items[0].id);
-          if (p && (String(p.sellerName || '').trim() || String(p.sellerPhone || '').trim())) {
-            return {
-              name: String(p.sellerName || '').trim() || state.seller.name,
-              phone: String(p.sellerPhone || '').trim() || state.seller.phone,
-              zalo: String(p.sellerZalo || '').trim() || String(p.sellerPhone || '').trim() || state.seller.zalo,
-              facebook: state.seller.facebook,
-              email: state.seller.email,
-              location: state.seller.location,
-              hours: state.seller.hours,
-              paymentNote: state.seller.paymentNote,
-              isOverride: true
-            };
-          }
-        }
-        return Object.assign({ isOverride: false }, state.seller);
+      function isValidCoupon(code) {
+        var c = String(code || '').trim().toUpperCase();
+        return c === 'RECRAFT10' || c === 'KHOINGHIEP10';
       }
 
       function copyText(text, okMsg) {
@@ -2569,12 +2675,8 @@
         try {
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(text).then(done).catch(fallback);
-          } else {
-            fallback();
-          }
-        } catch (err) {
-          fallback();
-        }
+          } else { fallback(); }
+        } catch (err) { fallback(); }
       }
 
       function formatNow() {
@@ -2583,11 +2685,51 @@
         return pad(d.getDate()) + '/' + pad(d.getMonth() + 1) + '/' + d.getFullYear() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
       }
 
-      var saved = loadMeta();
+      /* =====================================================================
+         STATE (Products are strictly fixed from FIXED_PRODUCTS)
+         ===================================================================== */
+      function getProduct(id) {
+        var t = Number(id);
+        for (var i = 0; i < FIXED_PRODUCTS.length; i++) {
+          if (FIXED_PRODUCTS[i].id === t) return FIXED_PRODUCTS[i];
+        }
+        return null;
+      }
+
+      function loadUserState() {
+        try {
+          var raw = window.localStorage.getItem(USER_KEY);
+          if (!raw) return { favs: [], cart: [] };
+          var obj = JSON.parse(raw);
+          var favs = (obj && Array.isArray(obj.favs)) ? obj.favs.map(Number).filter(function (id) { return Boolean(getProduct(id)); }) : [];
+          var cart = (obj && Array.isArray(obj.cart)) ? obj.cart.filter(function (c) { return c && getProduct(c.id) && Number(c.qty) > 0; }).map(function (c) { return { id: Number(c.id), qty: Math.min(99, Math.max(1, Math.round(Number(c.qty)))) }; }) : [];
+          return { favs: favs, cart: cart };
+        } catch (err) { return { favs: [], cart: [] }; }
+      }
+
+      function loadSeller() {
+        try {
+          var raw = window.localStorage.getItem(SELLER_KEY);
+          if (!raw) return Object.assign({}, DEFAULT_SELLER);
+          var obj = JSON.parse(raw);
+          return (obj && typeof obj === 'object') ? Object.assign({}, DEFAULT_SELLER, obj) : Object.assign({}, DEFAULT_SELLER);
+        } catch (err) { return Object.assign({}, DEFAULT_SELLER); }
+      }
+
+      function loadOrders() {
+        try {
+          var raw = window.localStorage.getItem(ORDERS_KEY);
+          if (!raw) return [];
+          var arr = JSON.parse(raw);
+          return Array.isArray(arr) ? arr : [];
+        } catch (err) { return []; }
+      }
+
+      var savedUser = loadUserState();
       var state = {
-        products: (saved && Array.isArray(saved.products) && saved.products.length > 0) ? saved.products : cloneDefaults(),
-        favs: (saved && Array.isArray(saved.favs)) ? saved.favs.map(Number).filter(Number.isFinite) : [],
-        cart: (saved && Array.isArray(saved.cart)) ? saved.cart : [],
+        products: FIXED_PRODUCTS,
+        favs: savedUser.favs,
+        cart: savedUser.cart,
         seller: loadSeller(),
         orders: loadOrders(),
         cat: 'all',
@@ -2596,11 +2738,8 @@
         sort: 'default',
         discountRate: 0,
         couponStatus: '',
-        selectedEditorId: 1,
         managerTab: 'products',
-        pendingUploadId: null,
         lightboxId: null,
-        resetArmed: false,
         purchase: {
           mode: 'single',
           items: [],
@@ -2608,98 +2747,84 @@
           discountRate: 0,
           step: 1,
           lastOrder: null,
-          lastSeller: null
+          lastSeller: null,
+          lastSummary: ''
         }
       };
 
-      function saveMeta() {
-        try {
-          window.localStorage.setItem(META_KEY, JSON.stringify({
-            products: state.products,
-            favs: state.favs,
-            cart: state.cart
-          }));
-        } catch (err) { /* ignore */ }
+      function saveUserState() {
+        try { window.localStorage.setItem(USER_KEY, JSON.stringify({ favs: state.favs, cart: state.cart })); }
+        catch (err) { /* ignore */ }
       }
 
-      function getProduct(id) {
-        var t = Number(id);
-        for (var i = 0; i < state.products.length; i++) {
-          if (state.products[i].id === t) return state.products[i];
-        }
-        return null;
+      function saveSeller() {
+        try { window.localStorage.setItem(SELLER_KEY, JSON.stringify(state.seller)); }
+        catch (err) { /* ignore */ }
       }
 
-      function getTheme(p) {
-        var idx = Math.abs(Number(p.themeIdx) || 0) % THEMES.length;
-        return THEMES[idx];
-      }
-
-      function getPhotoSrc(p) {
-        var stored = photoMap.get(String(p.id));
-        if (stored) return stored;
-        return p.defaultSrc || '';
+      function saveOrders() {
+        try { window.localStorage.setItem(ORDERS_KEY, JSON.stringify(state.orders)); }
+        catch (err) { /* ignore */ }
       }
 
       function getImgStyle(p) {
-        var fit = p.fit === 'contain' ? 'contain' : 'cover';
         var x = Number.isFinite(Number(p.posX)) ? Number(p.posX) : 50;
         var y = Number.isFinite(Number(p.posY)) ? Number(p.posY) : 50;
-        var z = Number.isFinite(Number(p.zoom)) ? Math.max(1, Math.min(2.5, Number(p.zoom))) : 1;
-        var r = Number.isFinite(Number(p.rotate)) ? Number(p.rotate) : 0;
-        return 'object-fit:' + fit + ';object-position:' + x + '% ' + y + '%;transform:scale(' + z + ') rotate(' + r + 'deg);';
+        return 'object-fit:cover;object-position:' + x + '% ' + y + '%;';
       }
 
       function photoFrameHtml(p, opts) {
         opts = opts || {};
-        var src = getPhotoSrc(p);
-        var th = getTheme(p);
-        var missing = !src;
-        var hint = p.defaultSrc ? p.defaultSrc : 'Drop / Upload';
-        return '<div class="photo-frame' + (missing ? ' is-missing' : '') + '" data-drop-id="' + p.id + '" style="--mat-bg:' + th.mat + ';--accent:' + th.accent + ';">' +
-          '<img src="' + escHtml(src) + '" alt="' + escHtml(p.name) + '" style="' + escHtml(getImgStyle(p)) + '" data-pimg="' + p.id + '" loading="lazy" />' +
-          '<div class="drop-fallback" data-action="upload-one" data-id="' + p.id + '" role="button" tabindex="0" aria-label="Test">' +
-            '<div class="drop-icon-circle">' + ICONS.camera + '</div>' +
-            '<span class="drop-title">Test</span>' +
-            '<span class="drop-hint">' + escHtml(hint) + '</span>' +
+        var th = p.theme;
+        var altText = fullTitleOf(p);
+
+        if (p.isCombo && Array.isArray(p.comboImages) && p.comboImages.length === 3) {
+          return '<div class="photo-frame is-combo" style="--mat-bg:' + th.mat + ';--accent:' + th.accent + ';">' +
+            '<div class="combo-grid">' +
+              '<div class="combo-tile"><img src="' + escHtml(p.comboImages[0]) + '" alt="Thỏ Trắng Mộng Mơ" data-combo-img loading="lazy" /></div>' +
+              '<div class="combo-tile"><img src="' + escHtml(p.comboImages[1]) + '" alt="Cáo Cam Híp Mắt" data-combo-img loading="lazy" /></div>' +
+              '<div class="combo-tile tile-center"><img src="' + escHtml(p.comboImages[2]) + '" alt="Gấu Nâu Nháy Mắt" data-combo-img loading="lazy" /></div>' +
+            '</div>' +
+            (opts.zoomHint ? '<span class="card-quick-zoom" aria-hidden="true">' + ICONS.eye + '</span>' : '') +
+          '</div>';
+        }
+
+        return '<div class="photo-frame" style="--mat-bg:' + th.mat + ';--accent:' + th.accent + ';">' +
+          '<img src="' + escHtml(p.image) + '" alt="' + escHtml(altText) + '" style="' + escHtml(getImgStyle(p)) + '" data-pimg="' + p.id + '" loading="lazy" />' +
+          '<div class="missing-fallback">' +
+            '<div class="missing-icon-circle">' + ICONS.camera + '</div>' +
+            '<span class="missing-title">Thiếu file ảnh</span>' +
+            '<span class="missing-hint">' + escHtml(p.image) + '</span>' +
           '</div>' +
-          (opts.zoomHint && !missing ? '<span class="card-quick-zoom" aria-hidden="true">' + ICONS.zoom + '</span>' : '') +
+          (opts.zoomHint ? '<span class="card-quick-zoom" aria-hidden="true">' + ICONS.zoom + '</span>' : '') +
         '</div>';
       }
 
-      /* Safe global image error/load handling */
+      /* Safe global image fallback handling */
       document.addEventListener('error', function (e) {
         var t = e.target;
-        if (t && t.tagName === 'IMG' && t.hasAttribute('data-pimg')) {
+        if (!t || t.tagName !== 'IMG') return;
+        if (t.hasAttribute('data-pimg')) {
           t.onerror = null;
           if (t.parentElement) t.parentElement.classList.add('is-missing');
-          updateLoadedCount();
-        } else if (t && t.tagName === 'IMG' && t.hasAttribute('data-school-logo') && t.dataset.logoFb !== '1') {
+        } else if (t.hasAttribute('data-combo-img')) {
+          t.onerror = null;
+          if (t.parentElement) t.parentElement.classList.add('is-missing');
+        } else if (t.hasAttribute('data-school-logo') && t.dataset.logoFb !== '1') {
           t.dataset.logoFb = '1';
           t.src = DEFAULT_SCHOOL_LOGO_SVG_DATAURL;
           var fav = document.getElementById('dynamic-favicon');
-          if (fav && !photoMap.get(LOGO_KEY)) fav.setAttribute('href', DEFAULT_SCHOOL_LOGO_SVG_DATAURL);
+          if (fav) fav.setAttribute('href', DEFAULT_SCHOOL_LOGO_SVG_DATAURL);
         }
       }, true);
 
-      document.addEventListener('load', function (e) {
-        var t = e.target;
-        if (t && t.tagName === 'IMG' && t.hasAttribute('data-pimg')) {
-          if (t.parentElement) t.parentElement.classList.remove('is-missing');
-          updateLoadedCount();
-        }
-      }, true);
+      function renderSchoolLogo(sizeCls) {
+        return '<img class="school-logo-img ' + escHtml(sizeCls || 'sl-md') + '" data-school-logo src="' + escHtml(DEFAULT_LOGO_FILE) + '" alt="Logo trường THPT A Hải Hậu" />';
+      }
 
-      function updateLoadedCount() {
-        var el = document.getElementById('photo-count-status');
-        if (!el) return;
-        var count = 0;
-        state.products.forEach(function (p) {
-          if (photoMap.has(String(p.id))) { count++; return; }
-          var img = document.querySelector('#products-grid img[data-pimg="' + p.id + '"]');
-          if (img && img.complete && img.naturalWidth > 0) count++;
-        });
-        el.textContent = count + '/' + state.products.length;
+      function initFavicon() {
+        var fav = document.getElementById('dynamic-favicon');
+        if (fav) fav.setAttribute('href', DEFAULT_SCHOOL_LOGO_SVG_DATAURL);
       }
 
       function toast(text, bg) {
@@ -2717,147 +2842,68 @@
         }, 2100);
       }
 
-      /* Canvas JPEG Compression (max 1200px, quality 0.85) */
-      function compressFile(file, cb) {
-        var reader = new FileReader();
-        reader.onload = function (ev) {
-          var img = new Image();
-          img.onload = function () {
-            try {
-              var max = 1200, w = img.width, h = img.height;
-              if (w > max || h > max) {
-                if (w >= h) { h = Math.round(h * max / w); w = max; }
-                else { w = Math.round(w * max / h); h = max; }
-              }
-              var cv = document.createElement('canvas');
-              cv.width = Math.max(1, w);
-              cv.height = Math.max(1, h);
-              cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
-              cb(null, cv.toDataURL('image/jpeg', 0.85));
-            } catch (err) { cb(err, null); }
-          };
-          img.onerror = function () { cb(new Error('img'), null); };
-          img.src = ev.target.result;
-        };
-        reader.onerror = function () { cb(new Error('read'), null); };
-        reader.readAsDataURL(file);
-      }
-
-      function assignPhoto(id, file) {
-        if (!file || !file.type || file.type.indexOf('image/') !== 0) return;
-        compressFile(file, function (err, dataUrl) {
-          if (err || !dataUrl) { toast('Test', '#E63946'); return; }
-          setStoredPhoto(id, dataUrl).then(function () {
-            refreshAll();
-            var p = getProduct(id);
-            toast(p ? p.name : 'Test', 'linear-gradient(135deg,#0FA968,#00B4D8)');
-          });
-        });
-      }
-
-      /* School Logo Helpers (image_52d782.jpg + SVG DataURL fallback) */
-      function getSchoolLogoSrc() {
-        return photoMap.get(LOGO_KEY) || DEFAULT_LOGO_FILE;
-      }
-
-      function renderSchoolLogo(sizeCls) {
-        return '<img class="school-logo-img ' + escHtml(sizeCls || 'sl-md') + '" data-school-logo src="' + escHtml(getSchoolLogoSrc()) + '" alt="Logo trường THPT A Hải Hậu" />';
-      }
-
-      function applySchoolLogos() {
-        var custom = photoMap.get(LOGO_KEY);
-        var src = custom || DEFAULT_LOGO_FILE;
-        var fav = document.getElementById('dynamic-favicon');
-        if (fav) fav.setAttribute('href', custom || DEFAULT_SCHOOL_LOGO_SVG_DATAURL);
-        document.querySelectorAll('img[data-school-logo]').forEach(function (img) {
-          img.dataset.logoFb = '';
-          img.src = src;
-        });
-      }
-
-      function assignLogoFile(file) {
-        if (!file || !file.type || file.type.indexOf('image/') !== 0) return;
-        compressFile(file, function (err, dataUrl) {
-          if (err || !dataUrl) { toast('Không thể đọc file logo', '#E63946'); return; }
-          setStoredPhoto(LOGO_KEY, dataUrl).then(function () {
-            applySchoolLogos();
-            if (document.getElementById('editor-overlay').classList.contains('is-open')) renderEditor();
-            toast('Đã cập nhật logo trường!', 'linear-gradient(135deg,#0099E5,#0FA968)');
-          });
-        });
-      }
-
-      function handleBulkUpload(fileList) {
-        var files = Array.prototype.slice.call(fileList || []).filter(function (f) {
-          return f && f.type && f.type.indexOf('image/') === 0;
-        });
-        if (!files.length) return;
-        var used = {};
-        var jobs = files.map(function (file) {
-          return new Promise(function (resolve) {
-            var low = (file.name || '').toLowerCase();
-            if (low.indexOf('image_52d782') !== -1 || low.indexOf('logo') !== -1 || low.indexOf('haihau') !== -1 || low.indexOf('truong') !== -1) {
-              assignLogoFile(file);
-              resolve();
-              return;
-            }
-            var targetId = null;
-            for (var i = 0; i < state.products.length; i++) {
-              var p = state.products[i];
-              var defBase = (p.defaultSrc || '').replace(/\.[^.]+$/, '').toLowerCase();
-              if ((defBase && low.indexOf(defBase) !== -1) || low.indexOf(p.name.toLowerCase()) !== -1) {
-                if (!used[p.id]) { targetId = p.id; used[p.id] = true; break; }
-              }
-            }
-            if (targetId === null) {
-              for (var j = 0; j < state.products.length; j++) {
-                var p2 = state.products[j];
-                if (!used[p2.id] && !photoMap.has(String(p2.id)) && !p2.defaultSrc) {
-                  targetId = p2.id; used[p2.id] = true; break;
-                }
-              }
-            }
-            if (targetId === null) {
-              for (var k = 0; k < state.products.length; k++) {
-                if (!used[state.products[k].id]) { targetId = state.products[k].id; used[state.products[k].id] = true; break; }
-              }
-            }
-            if (targetId === null) { resolve(); return; }
-            compressFile(file, function (err, url) {
-              if (err || !url) { resolve(); return; }
-              setStoredPhoto(targetId, url).then(resolve);
-            });
-          });
-        });
-        Promise.all(jobs).then(function () {
-          refreshAll();
-          toast('Test', 'linear-gradient(135deg,#00B4D8,#8B5CF6)');
-        });
-      }
-
       /* =====================================================================
          RENDERING
          ===================================================================== */
       function renderHeroCollage() {
         var el = document.getElementById('hero-collage');
         if (!el) return;
-        el.innerHTML = state.products.slice(0, 4).map(function (p, i) {
-          var th = getTheme(p);
-          return '<div class="polaroid" data-slot="' + i + '" data-drop-id="' + p.id + '" data-action="open-lightbox" data-id="' + p.id + '">' +
+        var picks = HERO_SHOWCASE_IDS.map(getProduct).filter(Boolean);
+        if (picks.length < 4) picks = state.products.slice(0, 4);
+        el.innerHTML = picks.map(function (p, i) {
+          var th = p.theme;
+          return '<div class="polaroid" data-slot="' + i + '" data-action="open-lightbox" data-id="' + p.id + '" title="' + escHtml(fullTitleOf(p)) + '">' +
             '<div class="washi-tape ' + WASHI_CLASSES[i % WASHI_CLASSES.length] + '" aria-hidden="true"></div>' +
             photoFrameHtml(p, { zoomHint: true }) +
             '<div class="polaroid-meta">' +
-              '<span>' + escHtml(p.name) + '</span>' +
-              '<span style="color:' + th.accent + ';">' + fmtVnd(p.price) + '</span>' +
+              '<span class="polaroid-name">' + escHtml(p.name.replace(' – Kiểu 1', '')) + '</span>' +
+              '<span style="color:' + th.accent + ';white-space:nowrap;">' + fmtVnd(p.price) + '</span>' +
             '</div>' +
           '</div>';
         }).join('');
       }
 
+      function renderComboSpotlight() {
+        var wrap = document.getElementById('combo-spotlight-wrap');
+        if (!wrap) return;
+        var combo = getProduct(14);
+        if (!combo) { wrap.innerHTML = ''; return; }
+        var saving = Math.max(0, (combo.originalPrice || 0) - combo.price);
+        wrap.innerHTML =
+          '<div class="combo-spotlight">' +
+            '<div class="combo-trio-preview" data-action="open-detail" data-id="' + combo.id + '" title="Xem chi tiết combo">' +
+              '<div class="combo-mini-card"><img src="image_2f14ee.jpg" alt="Thỏ Trắng Mộng Mơ" data-combo-img /></div>' +
+              '<div class="combo-mini-card"><img src="image_2f14eb.jpg" alt="Cáo Cam Híp Mắt" data-combo-img /></div>' +
+              '<div class="combo-mini-card"><img src="image_2f14d2.jpg" alt="Gấu Nâu Nháy Mắt" data-combo-img /></div>' +
+            '</div>' +
+            '<div class="combo-spotlight-info">' +
+              '<div class="combo-tag-row">' +
+                '<span class="combo-hot-pill">🔥 COMBO ĐẶC BIỆT</span>' +
+                (saving > 0 ? '<span class="combo-save-pill">Tiết kiệm ' + fmtVnd(saving) + ' (-10%)</span>' : '') +
+              '</div>' +
+              '<h3 class="combo-spotlight-title" data-action="open-detail" data-id="' + combo.id + '">' + escHtml(combo.name) + '</h3>' +
+              '<p class="combo-spotlight-desc">Trọn bộ 3 ống cắm bút / lọ hoa xinh xắn: <strong>Thỏ Trắng Mộng Mơ</strong> + <strong>Cáo Cam Híp Mắt</strong> + <strong>Gấu Nâu Nháy Mắt</strong>. Thích hợp làm quà tặng hoặc trang trí góc học tập đồng bộ!</p>' +
+            '</div>' +
+            '<div class="combo-spotlight-cta">' +
+              '<div class="combo-price-block">' +
+                (combo.originalPrice ? '<span class="price-old">' + fmtVnd(combo.originalPrice) + '</span>' : '') +
+                '<span class="combo-price-now">' + fmtVnd(combo.price) + '</span>' +
+              '</div>' +
+              '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-buy-now btn-combo-cta" style="min-height:42px;padding:0 18px;" data-action="buy-now" data-id="' + combo.id + '">' + ICONS.bag + '<span>Mua combo ngay</span></button>' +
+                '<button type="button" class="btn-add-compact" style="min-height:42px;padding:0 14px;--mat-bg:#FFFFFF;--accent:#E63946;" data-action="add-cart" data-id="' + combo.id + '">+ Giỏ</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+      }
+
       function renderCategories() {
         var el = document.getElementById('category-bar');
         if (!el) return;
-        var keys = ['all', 'carton', 'bottle', 'tote', 'mix'];
+        var present = {};
+        state.products.forEach(function (p) { present[p.cat] = true; });
+        var keys = ['all'].concat(['combo', 'tote', 'bottle', 'carton', 'mix'].filter(function (k) { return present[k]; }));
+
         var html = keys.map(function (k) {
           var c = CATS[k];
           var active = !state.onlyFavs && state.cat === k;
@@ -2865,14 +2911,14 @@
             ? 'background:' + c.bg + ';color:#FFFFFF;border-color:transparent;box-shadow:0 6px 14px -4px rgba(31,26,46,0.28);'
             : 'background:' + c.soft + ';color:' + c.color + ';border-color:' + c.color + '44;';
           return '<button type="button" class="cat-chip" data-action="filter-cat" data-cat="' + k + '" style="' + style + '">' +
-            c.icon + '<span>Test</span></button>';
+            c.icon + '<span>' + escHtml(c.label) + '</span></button>';
         }).join('');
 
         var favStyle = state.onlyFavs
           ? 'background:linear-gradient(135deg,#FF5A36,#EC4899);color:#FFFFFF;border-color:transparent;'
           : 'background:#FFF0F3;color:#E63946;border-color:rgba(230,57,70,0.35);';
         html += '<button type="button" class="cat-chip" data-action="toggle-fav-filter" style="' + favStyle + '">' +
-          ICONS.heartFill + '<span>Test</span><span class="badge-num" style="background:' + (state.onlyFavs ? '#FFFFFF;color:#E63946' : '#E63946;color:#FFFFFF') + ';">' + state.favs.length + '</span></button>';
+          ICONS.heartFill + '<span>Yêu thích</span><span class="badge-num" style="background:' + (state.onlyFavs ? '#FFFFFF;color:#E63946' : '#E63946;color:#FFFFFF') + ';">' + state.favs.length + '</span></button>';
         el.innerHTML = html;
       }
 
@@ -2881,7 +2927,11 @@
         if (state.onlyFavs) list = list.filter(function (p) { return state.favs.indexOf(p.id) !== -1; });
         else if (state.cat !== 'all') list = list.filter(function (p) { return p.cat === state.cat; });
         var q = state.search.trim().toLowerCase();
-        if (q) list = list.filter(function (p) { return p.name.toLowerCase().indexOf(q) !== -1; });
+        if (q) {
+          list = list.filter(function (p) {
+            return (p.type + ' ' + p.name + ' ' + p.desc).toLowerCase().indexOf(q) !== -1;
+          });
+        }
         if (state.sort === 'price-asc') list.sort(function (a, b) { return a.price - b.price; });
         else if (state.sort === 'price-desc') list.sort(function (a, b) { return b.price - a.price; });
         return list;
@@ -2892,43 +2942,49 @@
         var empty = document.getElementById('empty-state');
         document.getElementById('fav-count-badge').textContent = String(state.favs.length);
         document.getElementById('header-fav-btn').classList.toggle('is-active', state.onlyFavs);
+        document.getElementById('product-count-status').textContent = state.products.length + ' sản phẩm';
 
         var list = getFiltered();
         if (!list.length) {
           grid.innerHTML = '';
           empty.classList.remove('is-hidden');
-          updateLoadedCount();
           return;
         }
         empty.classList.add('is-hidden');
 
         grid.innerHTML = list.map(function (p) {
-          var th = getTheme(p);
+          var th = p.theme;
           var cMeta = CATS[p.cat] || CATS.mix;
           var isFav = state.favs.indexOf(p.id) !== -1;
-          return '<article class="product-card" data-drop-id="' + p.id + '" style="--accent:' + th.accent + ';--accent2:' + th.accent2 + ';--mat-bg:' + th.mat + ';--glow:' + th.glow + ';">' +
+          var saving = p.originalPrice && p.originalPrice > p.price ? (p.originalPrice - p.price) : 0;
+          return '<article class="product-card' + (p.isCombo ? ' is-combo-card' : '') + '" style="--accent:' + th.accent + ';--accent2:' + th.accent2 + ';--mat-bg:' + th.mat + ';--glow:' + th.glow + ';">' +
             '<div class="card-corner-tape" aria-hidden="true"></div>' +
-            '<div class="card-media" data-action="open-lightbox" data-id="' + p.id + '">' +
+            '<div class="card-media" data-action="' + (p.isCombo ? 'open-detail' : 'open-lightbox') + '" data-id="' + p.id + '">' +
               photoFrameHtml(p, { zoomHint: true }) +
-              '<span class="card-cat-dot">' + cMeta.icon + '<span>Test</span></span>' +
-              '<button type="button" class="card-fav-pill' + (isFav ? ' is-fav' : '') + '" data-action="toggle-fav" data-id="' + p.id + '" aria-label="Test">' +
+              '<span class="card-cat-dot">' + cMeta.icon + '<span>' + escHtml(cMeta.label) + '</span></span>' +
+              (saving > 0 ? '<span class="card-save-ribbon">Tiết kiệm ' + fmtVnd(saving) + '</span>' : '') +
+              '<button type="button" class="card-fav-pill' + (isFav ? ' is-fav' : '') + '" data-action="toggle-fav" data-id="' + p.id + '" aria-label="Yêu thích">' +
                 (isFav ? ICONS.heartFill : ICONS.heart) +
               '</button>' +
             '</div>' +
             '<div class="card-body">' +
+              '<div class="card-type">' + escHtml(p.type) + '</div>' +
               '<div class="card-top-row">' +
                 '<h3 class="card-name" data-action="open-detail" data-id="' + p.id + '">' + escHtml(p.name) + '</h3>' +
-                '<span class="price-pill">' + fmtVnd(p.price) + '</span>' +
+                '<div class="price-stack">' +
+                  (p.originalPrice ? '<span class="card-price-old">' + fmtVnd(p.originalPrice) + '</span>' : '') +
+                  '<span class="price-pill">' + fmtVnd(p.price) + '</span>' +
+                '</div>' +
               '</div>' +
+              '<p class="card-desc">' + escHtml(p.desc) + '</p>' +
               '<div class="card-actions">' +
-                '<button type="button" class="icon-sq-btn" data-action="open-detail" data-id="' + p.id + '" aria-label="Xem" title="Xem">' + ICONS.eye + '</button>' +
-                '<button type="button" class="btn-buy-now" data-action="buy-now" data-id="' + p.id + '">' + ICONS.bag + '<span>Mua ngay</span></button>' +
+                '<button type="button" class="icon-sq-btn" data-action="open-detail" data-id="' + p.id + '" aria-label="Xem chi tiết" title="Xem chi tiết">' + ICONS.eye + '</button>' +
+                '<button type="button" class="btn-buy-now' + (p.isCombo ? ' btn-combo-cta' : '') + '" data-action="buy-now" data-id="' + p.id + '">' + ICONS.bag + '<span>' + (p.isCombo ? 'Mua combo' : 'Mua ngay') + '</span></button>' +
                 '<button type="button" class="btn-add-compact" data-action="add-cart" data-id="' + p.id + '" title="Thêm vào giỏ">+ Giỏ</button>' +
               '</div>' +
             '</div>' +
           '</article>';
         }).join('');
-        updateLoadedCount();
       }
 
       function cartTotals() {
@@ -2951,34 +3007,37 @@
         document.getElementById('checkout-btn').disabled = state.cart.length === 0;
 
         var msg = document.getElementById('coupon-msg');
-        if (state.couponStatus === 'ok') { msg.style.color = '#096A43'; msg.textContent = 'Test (-10%)'; }
-        else if (state.couponStatus === 'err') { msg.style.color = '#E63946'; msg.textContent = 'Test'; }
+        if (state.couponStatus === 'ok') { msg.style.color = '#096A43'; msg.textContent = 'Đã áp dụng mã giảm giá (-10%)!'; }
+        else if (state.couponStatus === 'err') { msg.style.color = '#E63946'; msg.textContent = 'Mã giảm giá không hợp lệ.'; }
         else { msg.textContent = ''; }
 
         var box = document.getElementById('cart-items');
         if (!state.cart.length) {
-          box.innerHTML = '<div style="text-align:center;padding:52px 16px;color:var(--ink-soft);font-weight:800;">Test</div>';
+          box.innerHTML = '<div style="text-align:center;padding:52px 16px;color:var(--ink-soft);font-weight:700;line-height:1.6;">Giỏ hàng đang trống.<br/>Hãy chọn món đồ tái chế bạn yêu thích nhé!</div>';
           return;
         }
         box.innerHTML = state.cart.map(function (it) {
           var p = getProduct(it.id);
           if (!p) return '';
-          var th = getTheme(p);
+          var th = p.theme;
           return '<div class="cart-item" style="border-color:' + th.accent + '44;">' +
             '<div class="cart-thumb">' + photoFrameHtml(p) + '</div>' +
             '<div style="flex:1;min-width:0;">' +
-              '<div style="display:flex;justify-content:space-between;align-items:center;">' +
-                '<strong style="font-size:1rem;">' + escHtml(p.name) + '</strong>' +
-                '<button type="button" class="close-btn" style="width:26px;height:26px;" data-action="cart-rm" data-id="' + p.id + '" aria-label="Test">' + ICONS.trash + '</button>' +
+              '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px;">' +
+                '<div style="min-width:0;">' +
+                  '<div style="font-size:0.7rem;font-weight:800;color:' + th.accent + ';">' + escHtml(p.type) + '</div>' +
+                  '<strong style="font-size:0.95rem;line-height:1.25;">' + escHtml(p.name) + '</strong>' +
+                '</div>' +
+                '<button type="button" class="close-btn" style="width:26px;height:26px;flex-shrink:0;" data-action="cart-rm" data-id="' + p.id + '" aria-label="Xóa">' + ICONS.trash + '</button>' +
               '</div>' +
-              '<div style="font-size:0.84rem;font-weight:800;color:' + th.accent + ';margin:2px 0 8px;">' + fmtVnd(p.price) + '</div>' +
+              '<div style="font-size:0.82rem;font-weight:800;color:var(--ink-soft);margin:2px 0 8px;">' + fmtVnd(p.price) + (p.originalPrice ? ' <span class="card-price-old">' + fmtVnd(p.originalPrice) + '</span>' : '') + '</div>' +
               '<div style="display:flex;justify-content:space-between;align-items:center;">' +
                 '<div class="qty-stepper">' +
                   '<button type="button" data-action="cart-dec" data-id="' + p.id + '">−</button>' +
                   '<span>' + it.qty + '</span>' +
                   '<button type="button" data-action="cart-inc" data-id="' + p.id + '">+</button>' +
                 '</div>' +
-                '<strong style="font-size:0.88rem;color:var(--emerald-deep);">' + fmtVnd(p.price * it.qty) + '</strong>' +
+                '<strong style="font-size:0.9rem;color:var(--emerald-deep);">' + fmtVnd(p.price * it.qty) + '</strong>' +
               '</div>' +
             '</div>' +
           '</div>';
@@ -2987,11 +3046,11 @@
 
       function refreshAll() {
         renderHeroCollage();
+        renderComboSpotlight();
         renderCategories();
         renderProducts();
         renderCart();
         if (document.getElementById('editor-overlay').classList.contains('is-open')) renderEditor();
-        applySchoolLogos();
       }
 
       /* =====================================================================
@@ -3018,26 +3077,55 @@
       function openDetail(id) {
         var p = getProduct(id);
         if (!p) return;
-        var th = getTheme(p);
+        var th = p.theme;
+        var cMeta = CATS[p.cat] || CATS.mix;
         var isFav = state.favs.indexOf(p.id) !== -1;
         var qty = 1;
-        document.getElementById('detail-title').textContent = p.name;
+        var saving = p.originalPrice && p.originalPrice > p.price ? (p.originalPrice - p.price) : 0;
+
+        var includesHtml = '';
+        if (p.isCombo && Array.isArray(p.comboItemIds)) {
+          includesHtml = '<div class="combo-includes-box">' +
+            '<div style="font-size:0.78rem;font-weight:900;color:#B45309;">Combo bao gồm 3 sản phẩm:</div>' +
+            p.comboItemIds.map(function (cid) {
+              var sub = getProduct(cid);
+              if (!sub) return '';
+              return '<div class="combo-inc-item" data-action="open-lightbox" data-id="' + sub.id + '" title="Bấm để phóng to ảnh">' +
+                '<div class="combo-inc-thumb"><img src="' + escHtml(sub.image) + '" alt="' + escHtml(sub.name) + '" data-combo-img /></div>' +
+                '<div style="flex:1;min-width:0;">' +
+                  '<div style="font-weight:800;font-size:0.86rem;color:var(--ink);">' + escHtml(sub.name) + '</div>' +
+                  '<div style="font-size:0.74rem;font-weight:700;color:var(--ink-soft);">Giá lẻ: ' + fmtVnd(sub.price) + '</div>' +
+                '</div>' +
+                '<span style="font-size:0.72rem;font-weight:800;color:' + sub.theme.accent + ';">Xem ảnh</span>' +
+              '</div>';
+            }).join('') +
+          '</div>';
+        }
+
+        document.getElementById('detail-title').textContent = fullTitleOf(p);
         document.getElementById('detail-body').innerHTML =
           '<div class="detail-grid">' +
-            '<div style="cursor:zoom-in;" data-action="open-lightbox" data-id="' + p.id + '">' + photoFrameHtml(p, { zoomHint: true }) + '</div>' +
+            '<div style="cursor:' + (p.isCombo ? 'default' : 'zoom-in') + ';"' + (p.isCombo ? '' : ' data-action="open-lightbox" data-id="' + p.id + '"') + '>' + photoFrameHtml(p, { zoomHint: !p.isCombo }) + '</div>' +
             '<div style="display:flex;flex-direction:column;gap:12px;">' +
-              '<div style="display:flex;align-items:center;justify-content:flex-start;">' +
-                '<span class="price-pill" style="--mat-bg:' + th.mat + ';--accent:' + th.accent + ';font-size:1.15rem;padding:6px 16px;">' + fmtVnd(p.price) + '</span>' +
+              '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">' +
+                '<span class="cat-chip" style="background:' + cMeta.soft + ';color:' + cMeta.color + ';border-color:' + cMeta.color + '44;cursor:default;">' + cMeta.icon + '<span>' + escHtml(cMeta.label) + '</span></span>' +
+                '<div style="display:flex;align-items:baseline;gap:7px;">' +
+                  (p.originalPrice ? '<span class="price-old">' + fmtVnd(p.originalPrice) + '</span>' : '') +
+                  '<span class="price-pill" style="--mat-bg:' + th.mat + ';--accent:' + th.accent + ';font-size:1.15rem;padding:6px 16px;">' + fmtVnd(p.price) + '</span>' +
+                '</div>' +
               '</div>' +
-              '<h3 style="font-size:1.85rem;font-weight:900;">' + escHtml(p.name) + '</h3>' +
-              '<p style="color:var(--ink-soft);font-weight:600;">Test</p>' +
+              '<div>' +
+                '<div style="font-size:0.82rem;font-weight:800;color:' + th.accent + ';">' + escHtml(p.type) + (saving > 0 ? ' • Tiết kiệm ' + fmtVnd(saving) : '') + '</div>' +
+                '<h3 style="font-size:1.55rem;font-weight:900;line-height:1.2;">' + escHtml(p.name) + '</h3>' +
+              '</div>' +
+              '<div class="detail-desc-box">' + escHtml(p.desc) + '</div>' +
+              includesHtml +
               '<div style="display:flex;align-items:center;gap:10px;padding-top:4px;">' +
                 '<div class="qty-stepper"><button type="button" id="dt-dec">−</button><span id="dt-qty">1</span><button type="button" id="dt-inc">+</button></div>' +
                 '<button type="button" class="icon-sq-btn" style="--mat-bg:' + (isFav ? '#FFE4DC' : th.mat) + ';--accent:' + (isFav ? '#E63946' : th.accent) + ';" data-action="toggle-fav" data-id="' + p.id + '" aria-label="Yêu thích">' + (isFav ? ICONS.heartFill : ICONS.heart) + '</button>' +
-                '<button type="button" class="icon-sq-btn" style="--mat-bg:' + th.mat + ';--accent:' + th.accent + ';" data-action="edit-product" data-id="' + p.id + '" aria-label="Sửa">' + ICONS.edit + '</button>' +
               '</div>' +
-              '<div style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;">' +
-                '<button type="button" id="dt-buy" class="btn-buy-now" style="min-height:46px;font-size:0.95rem;">' + ICONS.bag + '<span>Mua ngay</span></button>' +
+              '<div style="display:flex;gap:8px;margin-top:4px;flex-wrap:wrap;">' +
+                '<button type="button" id="dt-buy" class="btn-buy-now' + (p.isCombo ? ' btn-combo-cta' : '') + '" style="min-height:46px;font-size:0.95rem;">' + ICONS.bag + '<span>' + (p.isCombo ? 'Mua combo ngay' : 'Mua ngay') + '</span></button>' +
                 '<button type="button" id="dt-add" class="btn-add-compact" style="min-height:46px;padding:0 16px;font-size:0.86rem;">+ Thêm vào giỏ</button>' +
               '</div>' +
             '</div>' +
@@ -3050,19 +3138,20 @@
         document.getElementById('dt-add').onclick = function () { addToCart(p.id, qty); closeModal('detail-overlay'); openCart(); };
       }
 
+      /* =====================================================================
+         MANAGER MODAL (Fixed Catalog Info + Seller Settings + Orders)
+         ===================================================================== */
       function renderMgrTabs() {
         var tabs = document.getElementById('mgr-tabs');
-        var footer = document.getElementById('editor-footer');
         if (!tabs) return;
         var defs = [
-          { key: 'products', label: 'Sản phẩm & Ảnh' },
+          { key: 'products', label: 'Sản phẩm cố định (' + state.products.length + ')' },
           { key: 'seller', label: 'Thông tin người bán' },
           { key: 'orders', label: 'Đơn hàng (' + state.orders.length + ')' }
         ];
         tabs.innerHTML = defs.map(function (t) {
           return '<button type="button" role="tab" class="mgr-tab-btn' + (state.managerTab === t.key ? ' is-active' : '') + '" data-action="mgr-tab" data-tab="' + t.key + '">' + escHtml(t.label) + '</button>';
         }).join('');
-        if (footer) footer.style.display = state.managerTab === 'products' ? 'flex' : 'none';
       }
 
       function renderSellerCardHtml(seller, opts) {
@@ -3078,7 +3167,7 @@
           '<div class="seller-card-head">' +
             renderSchoolLogo('sl-lg') +
             '<div style="min-width:0;flex:1;">' +
-              '<div style="font-size:0.74rem;font-weight:800;color:#009874;text-transform:uppercase;">Liên hệ người bán' + (seller.isOverride ? ' (riêng sản phẩm)' : '') + '</div>' +
+              '<div style="font-size:0.74rem;font-weight:800;color:#009874;text-transform:uppercase;">Liên hệ người bán</div>' +
               '<div class="seller-name">' + escHtml(seller.name || DEFAULT_SELLER.name) + '</div>' +
             '</div>' +
           '</div>' +
@@ -3101,7 +3190,7 @@
                 (smsBody ? '<a class="seller-action-btn sab-sms" href="' + escHtml(smsBody) + '">✉️ Gửi SMS kèm đơn</a>' : '') +
                 (fbUrl ? '<a class="seller-action-btn sab-fb" href="' + escHtml(fbUrl) + '" target="_blank" rel="noopener">📘 Facebook</a>' : '') +
                 (emailClean ? '<a class="seller-action-btn sab-mail" href="mailto:' + escHtml(emailClean) + '">📧 Gửi Email</a>' : '') +
-                (opts.orderSummary ? '<button type="button" class="seller-action-btn sab-copy" data-action="copy-order-summary">📋 Sao chép thông tin đơn hàng</button>' : '') +
+                (opts.orderSummary ? '<button type="button" class="seller-action-btn sab-copy" data-action="copy-order-summary">📋 Sao chép đơn hàng</button>' : '') +
               '</div>'
             : '') +
         '</div>';
@@ -3110,26 +3199,28 @@
       function renderEditor() {
         renderMgrTabs();
         var body = document.getElementById('editor-body');
+
         if (state.managerTab === 'seller') {
           var s = state.seller;
           body.innerHTML =
+            '<div class="fixed-notice">Lưu ý: Thông tin chỉnh sửa tại đây chỉ lưu trên trình duyệt thiết bị hiện tại. Để mọi khách truy cập đều thấy thông tin thật, hãy cập nhật cố định vào biến <code>DEFAULT_SELLER</code> trong file <code>index.html</code>.</div>' +
             '<div class="detail-grid">' +
               '<div>' +
                 '<div class="form-group"><label class="form-label">Họ và tên người bán *</label><input class="form-input" type="text" data-sfield="name" value="' + escHtml(s.name) + '" /></div>' +
                 '<div class="form-group"><label class="form-label">Số điện thoại *</label><input class="form-input" type="tel" data-sfield="phone" value="' + escHtml(s.phone) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Zalo (SĐT hoặc đường dẫn https://...)</label><input class="form-input" type="text" data-sfield="zalo" value="' + escHtml(s.zalo) + '" /></div>' +
+                '<div class="form-group"><label class="form-label">Zalo (SĐT hoặc link https://...)</label><input class="form-input" type="text" data-sfield="zalo" value="' + escHtml(s.zalo) + '" /></div>' +
                 '<div class="form-group"><label class="form-label">Facebook / Messenger URL</label><input class="form-input" type="url" placeholder="https://facebook.com/..." data-sfield="facebook" value="' + escHtml(s.facebook) + '" /></div>' +
                 '<div class="form-group"><label class="form-label">Email liên hệ</label><input class="form-input" type="email" data-sfield="email" value="' + escHtml(s.email) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Địa chỉ / Điểm giao dịch trực tiếp</label><input class="form-input" type="text" data-sfield="location" value="' + escHtml(s.location) + '" /></div>' +
+                '<div class="form-group"><label class="form-label">Địa chỉ / Điểm giao dịch</label><input class="form-input" type="text" data-sfield="location" value="' + escHtml(s.location) + '" /></div>' +
                 '<div class="form-group"><label class="form-label">Khung giờ liên hệ</label><input class="form-input" type="text" data-sfield="hours" value="' + escHtml(s.hours) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Ghi chú phương thức thanh toán / giao nhận</label><textarea class="form-input" rows="2" data-sfield="paymentNote">' + escHtml(s.paymentNote) + '</textarea></div>' +
+                '<div class="form-group"><label class="form-label">Ghi chú thanh toán / giao nhận</label><textarea class="form-input" rows="2" data-sfield="paymentNote">' + escHtml(s.paymentNote) + '</textarea></div>' +
                 '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">' +
-                  '<button type="button" class="btn-buy-now" style="flex:0 1 auto;padding:0 18px;" data-action="save-seller">Lưu thông tin người bán</button>' +
+                  '<button type="button" class="btn-buy-now" style="flex:0 1 auto;padding:0 18px;" data-action="save-seller">Lưu tạm trên máy này</button>' +
                   '<button type="button" class="pill-btn btn-soft" data-action="reset-seller">Khôi phục mẫu</button>' +
                 '</div>' +
               '</div>' +
               '<div>' +
-                '<div style="font-weight:900;font-size:0.86rem;color:var(--ink-soft);margin-bottom:8px;">Xem trước thẻ liên hệ hiển thị cho người mua:</div>' +
+                '<div style="font-weight:900;font-size:0.86rem;color:var(--ink-soft);margin-bottom:8px;">Xem trước thẻ liên hệ người bán:</div>' +
                 '<div id="seller-live-preview">' + renderSellerCardHtml(s, { showActions: false }) + '</div>' +
               '</div>' +
             '</div>';
@@ -3177,79 +3268,33 @@
           return;
         }
 
-        var sel = getProduct(state.selectedEditorId) || state.products[0];
-        if (!sel) return;
-        state.selectedEditorId = sel.id;
-
-        var listHtml = state.products.map(function (p) {
-          var th = getTheme(p);
-          return '<button type="button" class="editor-item' + (p.id === sel.id ? ' is-selected' : '') + '" data-action="editor-select" data-id="' + p.id + '">' +
-            '<div style="width:38px;flex-shrink:0;">' + photoFrameHtml(p) + '</div>' +
+        /* Read-only Fixed Products List */
+        var singleCount = state.products.filter(function (x) { return !x.isCombo; }).length;
+        var prodRows = state.products.map(function (p) {
+          var imgNote = p.isCombo
+            ? ('Ghép 3 ảnh: ' + (p.comboImages || []).join(', '))
+            : ('Ảnh: ' + p.image);
+          return '<div class="fixed-prod-row">' +
+            '<div class="fixed-prod-thumb">' + photoFrameHtml(p) + '</div>' +
             '<div style="flex:1;min-width:0;">' +
-              '<div style="font-weight:800;font-size:0.9rem;">' + escHtml(p.name) + '</div>' +
-              '<div style="font-size:0.76rem;font-weight:800;color:' + th.accent + ';">' + fmtVnd(p.price) + '</div>' +
-            '</div>' +
-          '</button>';
-        }).join('');
-
-        var swatches = THEMES.map(function (th, i) {
-          var act = (Number(sel.themeIdx) % THEMES.length) === i ? ' is-selected' : '';
-          return '<button type="button" class="swatch-btn' + act + '" style="background:linear-gradient(135deg,' + th.accent + ',' + th.accent2 + ');" data-action="editor-swatch" data-idx="' + i + '" aria-label="Test"></button>';
-        }).join('');
-
-        body.innerHTML =
-          '<div class="logo-manager-bar">' +
-            '<div style="display:flex;align-items:center;gap:10px;">' +
-              renderSchoolLogo('sl-xl') +
-              '<div><div style="font-weight:900;font-size:0.9rem;color:#1A0E5C;">Logo trường (THPT A Hải Hậu)</div><div style="font-family:var(--font-mono);font-size:0.7rem;color:var(--ink-soft);">image_52d782.jpg</div></div>' +
-            '</div>' +
-            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-              '<button type="button" class="pill-btn btn-aqua" data-action="upload-logo">' + ICONS.upload + '<span>Đổi logo</span></button>' +
-              '<button type="button" class="pill-btn btn-soft" data-action="reset-logo"><span>Mặc định</span></button>' +
-            '</div>' +
-          '</div>' +
-          '<div class="editor-grid">' +
-            '<div class="editor-list">' + listHtml + '</div>' +
-            '<div>' +
-              '<div class="reframe-panel">' +
-                '<div id="ed-preview" style="max-width:200px;margin:0 auto;width:100%;">' + photoFrameHtml(sel) + '</div>' +
-                '<div>' +
-                  '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;">' +
-                    '<button type="button" class="pill-btn btn-aqua" data-action="upload-one" data-id="' + sel.id + '">' + ICONS.upload + '<span>Tải ảnh</span></button>' +
-                    '<button type="button" class="pill-btn btn-soft" data-action="editor-fit">' + ICONS.zoom + '<span>' + (sel.fit === 'contain' ? 'Contain' : 'Cover') + '</span></button>' +
-                    '<button type="button" class="pill-btn btn-fav" data-action="editor-rm-photo">' + ICONS.trash + '<span>Xóa ảnh</span></button>' +
-                  '</div>' +
-                  '<div class="slider-row"><div class="slider-head"><span>Zoom</span><span id="lbl-zoom">' + Math.round((sel.zoom || 1) * 100) + '%</span></div><input type="range" min="1" max="2.5" step="0.05" value="' + (sel.zoom || 1) + '" data-reframe="zoom" /></div>' +
-                  '<div class="slider-row"><div class="slider-head"><span>Pan X</span><span id="lbl-x">' + (sel.posX != null ? sel.posX : 50) + '%</span></div><input type="range" min="0" max="100" step="1" value="' + (sel.posX != null ? sel.posX : 50) + '" data-reframe="posX" /></div>' +
-                  '<div class="slider-row"><div class="slider-head"><span>Pan Y</span><span id="lbl-y">' + (sel.posY != null ? sel.posY : 50) + '%</span></div><input type="range" min="0" max="100" step="1" value="' + (sel.posY != null ? sel.posY : 50) + '" data-reframe="posY" /></div>' +
-                  '<div class="slider-row"><div class="slider-head"><span>Rotate</span><span id="lbl-rot">' + (sel.rotate || 0) + '°</span></div><input type="range" min="-180" max="180" step="5" value="' + (sel.rotate || 0) + '" data-reframe="rotate" /></div>' +
-                '</div>' +
-              '</div>' +
-              '<div class="form-grid-2">' +
-                '<div class="form-group"><label class="form-label">Tên sản phẩm</label><input class="form-input" type="text" data-field="name" value="' + escHtml(sel.name) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Giá (₫)</label><input class="form-input" type="number" min="0" step="1000" data-field="price" value="' + sel.price + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Danh mục</label><select class="form-input" data-field="cat">' +
-                  ['carton', 'bottle', 'tote', 'mix'].map(function (c, i) { return '<option value="' + c + '"' + (sel.cat === c ? ' selected' : '') + '>Test ' + (i + 1) + '</option>'; }).join('') +
-                '</select></div>' +
-                '<div class="form-group"><label class="form-label">Màu thẻ</label><div class="swatch-row">' + swatches + '</div></div>' +
-              '</div>' +
-              '<details class="prod-seller-details">' +
-                '<summary>Người bán riêng cho sản phẩm này (tuỳ chọn)</summary>' +
-                '<div class="form-grid-2" style="margin-top:8px;">' +
-                  '<div class="form-group"><label class="form-label">Họ tên</label><input class="form-input" type="text" placeholder="Để trống = dùng mặc định" data-field="sellerName" value="' + escHtml(sel.sellerName || '') + '" /></div>' +
-                  '<div class="form-group"><label class="form-label">Số điện thoại</label><input class="form-input" type="tel" placeholder="VD: 0912..." data-field="sellerPhone" value="' + escHtml(sel.sellerPhone || '') + '" /></div>' +
-                '</div>' +
-                '<div class="form-group" style="margin-bottom:0;"><label class="form-label">Zalo / link liên hệ riêng</label><input class="form-input" type="text" placeholder="SĐT hoặc URL Zalo" data-field="sellerZalo" value="' + escHtml(sel.sellerZalo || '') + '" /></div>' +
-              '</details>' +
-              '<div style="display:flex;justify-content:flex-end;margin-top:10px;">' +
-                '<button type="button" class="pill-btn btn-fav" data-action="editor-delete" data-id="' + sel.id + '">' + ICONS.trash + '<span>Xóa sản phẩm</span></button>' +
+              '<div style="font-size:0.72rem;font-weight:800;color:' + p.theme.accent + ';">' + escHtml(p.type) + '</div>' +
+              '<div style="font-weight:900;font-size:0.96rem;">' + escHtml(p.name) + ' — <span style="color:#009874;">' + fmtVnd(p.price) + '</span>' + (p.originalPrice ? ' <span class="card-price-old">' + fmtVnd(p.originalPrice) + '</span>' : '') + '</div>' +
+              '<div style="font-size:0.8rem;color:var(--ink-soft);margin:2px 0 4px;">' + escHtml(p.desc) + '</div>' +
+              '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
+                '<span class="missing-hint">' + escHtml(imgNote) + '</span>' +
+                (!p.isCombo ? '<button type="button" class="pill-btn btn-soft" style="padding:3px 9px;font-size:0.72rem;" data-action="copy-text" data-text="' + escHtml(p.image) + '">Sao chép tên file</button>' : '') +
               '</div>' +
             '</div>' +
           '</div>';
+        }).join('');
+
+        body.innerHTML =
+          '<div class="fixed-notice">Danh sách gồm <strong>' + singleCount + ' sản phẩm lẻ + 1 combo ưu đãi</strong> đã được <strong>cố định trong mã nguồn</strong>. Khi đăng lên hosting, hãy đặt đủ <strong>' + singleCount + ' file ảnh sản phẩm</strong> cùng logo <code>' + escHtml(DEFAULT_LOGO_FILE) + '</code> ngang hàng với <code>index.html</code> (combo tự ghép từ 3 ảnh lọ hoa sẵn có).</div>' +
+          '<div class="fixed-prod-list">' + prodRows + '</div>';
       }
 
       /* =====================================================================
-         REALISTIC DIRECT PURCHASE MODAL (#purchaseModal)
+         PURCHASE MODAL (#purchaseModal)
          ===================================================================== */
       function purchaseTotals() {
         var sub = 0;
@@ -3287,7 +3332,8 @@
           discountRate: 0,
           step: 1,
           lastOrder: null,
-          lastSeller: null
+          lastSeller: null,
+          lastSummary: ''
         };
         renderPurchaseModal();
         openModal('purchaseModal');
@@ -3303,14 +3349,11 @@
           discountRate: state.discountRate || 0,
           step: 1,
           lastOrder: null,
-          lastSeller: null
+          lastSeller: null,
+          lastSummary: ''
         };
         renderPurchaseModal();
         openModal('purchaseModal');
-      }
-
-      function openCheckout() {
-        openPurchaseFromCart();
       }
 
       function updatePurchaseTotalsUI() {
@@ -3361,14 +3404,11 @@
                 '</div>' +
               '</div>' +
               renderSellerCardHtml(sel, { orderSummary: summaryText, showActions: true }) +
-              '<div class="no-print" style="text-align:center;">' +
-                '<button type="button" style="font-size:0.78rem;font-weight:800;color:#0077B6;text-decoration:underline;" data-action="edit-seller-shortcut">Đây là thông tin mẫu? Chỉnh sửa thông tin người bán →</button>' +
-              '</div>' +
               '<div style="display:flex;gap:8px;flex-wrap:wrap;" class="no-print">' +
-                '<button type="button" class="pill-btn btn-soft" style="flex:1;min-height:44px;" data-action="print-ticket">Xem lại đơn / In phiếu</button>' +
+                '<button type="button" class="pill-btn btn-soft" style="flex:1;min-height:44px;" data-action="print-ticket">In / Lưu phiếu đơn</button>' +
                 '<button type="button" class="cta-primary" style="flex:1;min-height:44px;padding:9px 14px;" data-action="close-purchase">Đóng &amp; Tiếp tục xem</button>' +
               '</div>' +
-              '<div style="font-size:0.74rem;color:var(--ink-soft);font-weight:600;">Lưu ý: Bản web tĩnh lưu đơn hàng ngay trên trình duyệt thiết bị này; vui lòng gọi hoặc nhắn Zalo/SMS để báo trực tiếp cho người bán.</div>' +
+              '<div style="font-size:0.74rem;color:var(--ink-soft);font-weight:600;">Vui lòng gọi điện hoặc gửi tin nhắn Zalo/SMS kèm mã đơn để báo trực tiếp cho người bán xác nhận nhé!</div>' +
             '</div>';
           return;
         }
@@ -3381,8 +3421,9 @@
           return '<div class="purchase-item-row">' +
             '<div class="purchase-item-thumb">' + photoFrameHtml(p) + '</div>' +
             '<div style="flex:1;min-width:0;">' +
+              '<div style="font-size:0.7rem;font-weight:800;color:' + p.theme.accent + ';">' + escHtml(p.type) + '</div>' +
               '<div style="font-weight:900;font-size:0.98rem;">' + escHtml(p.name) + '</div>' +
-              '<div style="font-size:0.8rem;font-weight:700;color:var(--ink-soft);">Đơn giá: ' + fmtVnd(p.price) + '</div>' +
+              '<div style="font-size:0.8rem;font-weight:700;color:var(--ink-soft);">Đơn giá: ' + fmtVnd(p.price) + (p.originalPrice ? ' <span class="card-price-old">' + fmtVnd(p.originalPrice) + '</span>' : '') + '</div>' +
               '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;flex-wrap:wrap;">' +
                 '<div class="qty-stepper">' +
                   '<button type="button" data-action="p-qty-dec" data-id="' + p.id + '" aria-label="Giảm">−</button>' +
@@ -3400,7 +3441,7 @@
             '<div style="font-weight:800;font-size:0.82rem;color:var(--ink-soft);margin-bottom:6px;">Số lượng mua</div>' +
             '<div class="purchase-item-list">' + itemsHtml + '</div>' +
             '<div class="coupon-row" style="margin-bottom:10px;">' +
-              '<input id="p-coupon-input" type="text" placeholder="Mã giảm giá (tuỳ chọn: TEST10)" value="' + escHtml(state.purchase.couponCode || '') + '" />' +
+              '<input id="p-coupon-input" type="text" placeholder="Mã giảm giá (tuỳ chọn: RECRAFT10)" value="' + escHtml(state.purchase.couponCode || '') + '" />' +
               '<button type="button" class="pill-btn btn-violet" data-action="p-apply-coupon">Áp dụng</button>' +
             '</div>' +
             '<div class="purchase-summary-box">' +
@@ -3415,43 +3456,38 @@
             '</div>' +
             '<div class="form-grid-2">' +
               '<div class="form-group"><label class="form-label" for="p-buyer-name">Họ tên người mua (không bắt buộc)</label><input id="p-buyer-name" class="form-input" type="text" placeholder="VD: Trần Văn B" /></div>' +
-              '<div class="form-group"><label class="form-label" for="p-buyer-note">Ghi chú (không bắt buộc)</label><input id="p-buyer-note" class="form-input" type="text" placeholder="VD: Nhận tại lớp/sân trường, giờ ra chơi..." /></div>' +
+              '<div class="form-group"><label class="form-label" for="p-buyer-note">Ghi chú (không bắt buộc)</label><input id="p-buyer-note" class="form-input" type="text" placeholder="VD: Nhận tại lớp/sân trường..." /></div>' +
             '</div>' +
             '<button type="submit" class="cta-primary" style="width:100%;min-height:48px;font-size:0.96rem;">Xác nhận mua &amp; Xem liên hệ người bán</button>' +
-            '<div class="purchase-note">Sau khi xác nhận, hệ thống sẽ hiển thị đầy đủ thông tin liên hệ của người bán để bạn trao đổi và chốt đơn.</div>' +
+            '<div class="purchase-note">Sau khi xác nhận, hệ thống sẽ hiển thị đầy đủ họ tên, SĐT và phương thức liên hệ người bán để bạn trao đổi và chốt đơn.</div>' +
           '</form>';
       }
 
+      /* Lightbox */
       function closeLightbox() { state.lightboxId = null; document.getElementById('lightbox-overlay').classList.remove('is-open'); syncLock(); }
 
       function openLightbox(id) {
         var p = getProduct(id);
         if (!p) return;
-        var src = getPhotoSrc(p);
-        if (!src) {
-          state.pendingUploadId = p.id;
-          document.getElementById('single-file-input').click();
-          return;
-        }
+        if (p.isCombo) { openDetail(p.id); return; }
         state.lightboxId = p.id;
         var img = document.getElementById('lb-img');
-        img.src = src;
-        img.alt = p.name;
+        img.src = p.image;
+        img.alt = fullTitleOf(p);
         img.onerror = function () {
           img.onerror = null;
           closeLightbox();
-          toast('Chưa có ảnh cho ' + p.name, '#D97736');
+          toast('Chưa tìm thấy file ảnh: ' + p.image, '#D97736');
         };
-        document.getElementById('lb-name').textContent = p.name;
+        document.getElementById('lb-name').textContent = fullTitleOf(p);
         document.getElementById('lb-price').textContent = fmtVnd(p.price);
 
+        var singleList = state.products.filter(function (x) { return !x.isCombo; });
         var strip = document.getElementById('lb-filmstrip');
         if (strip) {
-          var withImg = state.products.filter(function (x) { return Boolean(getPhotoSrc(x)); });
-          strip.innerHTML = withImg.map(function (x) {
-            var th = getTheme(x);
-            return '<button type="button" class="lb-thumb' + (x.id === p.id ? ' is-active' : '') + '" style="--accent:' + th.accent + ';" data-action="open-lightbox" data-id="' + x.id + '" aria-label="' + escHtml(x.name) + '">' +
-              '<img src="' + escHtml(getPhotoSrc(x)) + '" alt="' + escHtml(x.name) + '" />' +
+          strip.innerHTML = singleList.map(function (x) {
+            return '<button type="button" class="lb-thumb' + (x.id === p.id ? ' is-active' : '') + '" style="--accent:' + x.theme.accent + ';" data-action="open-lightbox" data-id="' + x.id + '" aria-label="' + escHtml(x.name) + '">' +
+              '<img src="' + escHtml(x.image) + '" alt="' + escHtml(x.name) + '" />' +
             '</button>';
           }).join('');
         }
@@ -3460,7 +3496,7 @@
       }
 
       function stepLightbox(dir) {
-        var list = state.products.filter(function (x) { return Boolean(getPhotoSrc(x)); });
+        var list = state.products.filter(function (x) { return !x.isCombo; });
         if (!list.length) return;
         var idx = list.findIndex(function (x) { return x.id === state.lightboxId; });
         openLightbox(list[(idx + dir + list.length) % list.length].id);
@@ -3471,44 +3507,28 @@
         var amt = Math.max(1, Number(qty) || 1);
         var hit = false;
         for (var i = 0; i < state.cart.length; i++) {
-          if (state.cart[i].id === id) { state.cart[i].qty += amt; hit = true; break; }
+          if (state.cart[i].id === id) { state.cart[i].qty = Math.min(99, state.cart[i].qty + amt); hit = true; break; }
         }
-        if (!hit) state.cart.push({ id: id, qty: amt });
-        saveMeta();
+        if (!hit) state.cart.push({ id: id, qty: Math.min(99, amt) });
+        saveUserState();
         renderCart();
         var p = getProduct(id);
-        toast('+' + amt + ' ' + (p ? p.name : 'Test'), 'linear-gradient(135deg,#FF5A36,#EC4899)');
+        toast('Đã thêm ' + (p ? p.name : 'sản phẩm') + ' vào giỏ!', 'linear-gradient(135deg,#FF5A36,#EC4899)');
       }
 
       function toggleFav(id) {
         var idx = state.favs.indexOf(id);
         if (idx === -1) state.favs.push(id);
         else state.favs.splice(idx, 1);
-        saveMeta();
+        saveUserState();
         renderCategories();
         renderProducts();
       }
 
-      /* Events */
+      /* =====================================================================
+         EVENTS
+         ===================================================================== */
       function initEvents() {
-        document.getElementById('bulk-file-input').addEventListener('change', function (e) {
-          handleBulkUpload(e.target.files);
-          e.target.value = '';
-        });
-
-        document.getElementById('single-file-input').addEventListener('change', function (e) {
-          var f = e.target.files && e.target.files[0];
-          if (f && state.pendingUploadId != null) assignPhoto(state.pendingUploadId, f);
-          state.pendingUploadId = null;
-          e.target.value = '';
-        });
-
-        document.getElementById('logo-file-input').addEventListener('change', function (e) {
-          var f = e.target.files && e.target.files[0];
-          if (f) assignLogoFile(f);
-          e.target.value = '';
-        });
-
         document.getElementById('sort-select').addEventListener('change', function (e) {
           state.sort = e.target.value;
           renderProducts();
@@ -3525,20 +3545,14 @@
             syncLock();
             return;
           }
-          if (e.target.id === 'lightbox-overlay') {
-            closeLightbox();
-            return;
-          }
+          if (e.target.id === 'lightbox-overlay') { closeLightbox(); return; }
+
           var btn = e.target.closest('[data-action]');
           if (!btn) return;
           var act = btn.getAttribute('data-action');
           var id = Number(btn.getAttribute('data-id'));
 
-          if (act === 'bulk-upload') document.getElementById('bulk-file-input').click();
-          else if (act === 'upload-logo') document.getElementById('logo-file-input').click();
-          else if (act === 'reset-logo') { setStoredPhoto(LOGO_KEY, null).then(function () { applySchoolLogos(); refreshAll(); toast('Đã khôi phục logo mặc định', '#0099E5'); }); }
-          else if (act === 'upload-one') { e.stopPropagation(); state.pendingUploadId = id; document.getElementById('single-file-input').click(); }
-          else if (act === 'filter-cat') { state.onlyFavs = false; state.cat = btn.getAttribute('data-cat'); renderCategories(); renderProducts(); }
+          if (act === 'filter-cat') { state.onlyFavs = false; state.cat = btn.getAttribute('data-cat'); renderCategories(); renderProducts(); }
           else if (act === 'toggle-fav-filter') { state.onlyFavs = !state.onlyFavs; renderCategories(); renderProducts(); }
           else if (act === 'reset-filters') { state.cat = 'all'; state.onlyFavs = false; state.search = ''; state.sort = 'default'; document.getElementById('search-input').value = ''; document.getElementById('sort-select').value = 'default'; renderCategories(); renderProducts(); }
           else if (act === 'toggle-fav') { e.stopPropagation(); toggleFav(id); if (document.getElementById('detail-overlay').classList.contains('is-open')) openDetail(id); }
@@ -3557,7 +3571,7 @@
           }
           else if (act === 'p-apply-coupon') {
             var pc = (document.getElementById('p-coupon-input').value || '').trim().toUpperCase();
-            if (pc === 'TEST' || pc === 'TEST10') {
+            if (isValidCoupon(pc)) {
               state.purchase.couponCode = pc;
               state.purchase.discountRate = 0.10;
               toast('Đã áp dụng mã giảm giá 10%!', 'linear-gradient(135deg,#009874,#84CC16)');
@@ -3570,9 +3584,9 @@
           }
           else if (act === 'copy-seller-phone') copyText(btn.getAttribute('data-phone') || '', 'Đã sao chép SĐT người bán!');
           else if (act === 'copy-order-summary') copyText(state.purchase.lastSummary || '', 'Đã sao chép nội dung đơn hàng!');
-          else if (act === 'edit-seller-shortcut') { closeModal('purchaseModal'); state.managerTab = 'seller'; renderEditor(); openModal('editor-overlay'); }
+          else if (act === 'copy-text') copyText(btn.getAttribute('data-text') || '', 'Đã sao chép!');
           else if (act === 'mgr-tab') { state.managerTab = btn.getAttribute('data-tab') || 'products'; renderEditor(); }
-          else if (act === 'save-seller') { saveSeller(); toast('Đã lưu thông tin người bán!', 'linear-gradient(135deg,#009874,#00A8E8)'); }
+          else if (act === 'save-seller') { saveSeller(); toast('Đã lưu thông tin người bán trên thiết bị này!', 'linear-gradient(135deg,#009874,#00A8E8)'); }
           else if (act === 'reset-seller') { state.seller = Object.assign({}, DEFAULT_SELLER); saveSeller(); renderEditor(); toast('Đã khôi phục thông tin mẫu', '#00A8E8'); }
           else if (act === 'delete-order') {
             var dcode = btn.getAttribute('data-code');
@@ -3603,14 +3617,7 @@
           }
           else if (act === 'open-detail') { e.stopPropagation(); openDetail(id); }
           else if (act === 'close-detail') closeModal('detail-overlay');
-          else if (act === 'edit-product') {
-            closeModal('detail-overlay');
-            state.selectedEditorId = id;
-            state.managerTab = 'products';
-            renderEditor();
-            openModal('editor-overlay');
-          }
-          else if (act === 'open-cart') openCart();
+          else if (act === 'open-cart') { e.preventDefault(); openCart(); }
           else if (act === 'close-cart') closeCart();
           else if (act === 'cart-inc' || act === 'cart-dec') {
             var ci = state.cart.find(function (x) { return x.id === id; });
@@ -3619,18 +3626,18 @@
               else if (ci.qty > 1) ci.qty -= 1;
               else state.cart = state.cart.filter(function (x) { return x.id !== id; });
               if (!state.cart.length) { state.discountRate = 0; state.couponStatus = ''; }
-              saveMeta(); renderCart();
+              saveUserState(); renderCart();
             }
           }
           else if (act === 'cart-rm') {
             state.cart = state.cart.filter(function (x) { return x.id !== id; });
             if (!state.cart.length) { state.discountRate = 0; state.couponStatus = ''; }
-            saveMeta(); renderCart();
+            saveUserState(); renderCart();
           }
           else if (act === 'apply-coupon') {
             var codeIn = (document.getElementById('coupon-input').value || '').trim().toUpperCase();
             var cmsg = document.getElementById('coupon-msg');
-            if (codeIn === 'TEST' || codeIn === 'TEST10') {
+            if (isValidCoupon(codeIn)) {
               state.discountRate = 0.10;
               state.couponStatus = 'ok';
             } else {
@@ -3644,88 +3651,13 @@
               cmsg.classList.add('coupon-pulse');
             }
           }
-          else if (act === 'open-checkout') openCheckout();
-          else if (act === 'close-checkout') closeModal('checkout-overlay');
+          else if (act === 'open-checkout') openPurchaseFromCart();
           else if (act === 'print-ticket') {
             try { window.print(); } catch (err) { toast('Không thể in trên thiết bị này', '#E63946'); }
           }
           else if (act === 'open-editor') { renderEditor(); openModal('editor-overlay'); }
           else if (act === 'close-editor') closeModal('editor-overlay');
-          else if (act === 'editor-select') { state.selectedEditorId = id; renderEditor(); }
-          else if (act === 'editor-swatch') {
-            var sp = getProduct(state.selectedEditorId);
-            if (sp) { sp.themeIdx = Number(btn.getAttribute('data-idx')) || 0; saveMeta(); refreshAll(); }
-          }
-          else if (act === 'editor-fit') {
-            var fp = getProduct(state.selectedEditorId);
-            if (fp) { fp.fit = fp.fit === 'contain' ? 'cover' : 'contain'; saveMeta(); refreshAll(); }
-          }
-          else if (act === 'editor-rm-photo') {
-            var rp = getProduct(state.selectedEditorId);
-            if (rp) {
-              rp.defaultSrc = '';
-              saveMeta();
-              setStoredPhoto(rp.id, null).then(function () { refreshAll(); toast('Đã gỡ ảnh sản phẩm', '#D97736'); });
-            }
-          }
-          else if (act === 'editor-add') {
-            var maxId = state.products.reduce(function (m, x) { return Math.max(m, x.id); }, 0);
-            var nextId = maxId + 1;
-            var newProd = {
-              id: nextId,
-              name: 'test' + nextId,
-              cat: 'mix',
-              price: 50000,
-              themeIdx: (nextId - 1) % THEMES.length,
-              defaultSrc: '',
-              fit: 'cover',
-              posX: 50,
-              posY: 50,
-              zoom: 1,
-              rotate: 0
-            };
-            state.products.push(newProd);
-            state.selectedEditorId = nextId;
-            saveMeta();
-            refreshAll();
-            toast('Đã thêm ' + newProd.name, 'linear-gradient(135deg,#0FA968,#00B4D8)');
-          }
-          else if (act === 'editor-delete') {
-            if (state.products.length <= 1) { toast('Cần giữ lại ít nhất 1 sản phẩm', '#E63946'); return; }
-            state.products = state.products.filter(function (x) { return x.id !== id; });
-            state.favs = state.favs.filter(function (fid) { return fid !== id; });
-            state.cart = state.cart.filter(function (c) { return c.id !== id; });
-            state.selectedEditorId = state.products[0].id;
-            saveMeta();
-            setStoredPhoto(id, null).then(function () { refreshAll(); toast('Đã xóa sản phẩm', '#E63946'); });
-          }
-          else if (act === 'editor-reset') {
-            if (!state.resetArmed) {
-              state.resetArmed = true;
-              toast('Bấm lại lần nữa để khôi phục mặc định', '#FB8500');
-              setTimeout(function () { state.resetArmed = false; }, 4000);
-              return;
-            }
-            state.resetArmed = false;
-            state.products = cloneDefaults();
-            state.favs = [];
-            state.cart = [];
-            state.discountRate = 0;
-            state.couponStatus = '';
-            state.selectedEditorId = 1;
-            saveMeta();
-            clearStoredPhotos().then(function () { refreshAll(); toast('Đã khôi phục mặc định!', '#009874'); });
-          }
-          else if (act === 'open-lightbox') {
-            e.stopPropagation();
-            var frame = btn.querySelector ? btn.querySelector('.photo-frame') : null;
-            if (frame && frame.classList.contains('is-missing')) {
-              state.pendingUploadId = id;
-              document.getElementById('single-file-input').click();
-            } else {
-              openLightbox(id);
-            }
-          }
+          else if (act === 'open-lightbox') { e.stopPropagation(); openLightbox(id); }
           else if (act === 'close-lightbox') closeLightbox();
           else if (act === 'lb-prev') stepLightbox(-1);
           else if (act === 'lb-next') stepLightbox(1);
@@ -3751,10 +3683,10 @@
             var totals = purchaseTotals();
             var orderItems = state.purchase.items.map(function (it) {
               var p = getProduct(it.id);
-              return p ? { id: p.id, name: p.name, qty: it.qty, price: p.price, sub: p.price * it.qty } : null;
+              return p ? { id: p.id, name: fullTitleOf(p), qty: it.qty, price: p.price, sub: p.price * it.qty } : null;
             }).filter(Boolean);
             var code = '#RC-' + Math.floor(1000 + Math.random() * 9000);
-            var seller = getEffectiveSeller(orderItems);
+            var seller = Object.assign({}, state.seller);
             var order = {
               code: code,
               time: formatNow(),
@@ -3776,7 +3708,7 @@
               state.couponStatus = '';
               var ci = document.getElementById('coupon-input');
               if (ci) ci.value = '';
-              saveMeta();
+              saveUserState();
               renderCart();
             }
 
@@ -3803,7 +3735,7 @@
           }
         });
 
-        /* Live Reframe Sliders, Product Fields, Seller Fields & Order Status */
+        /* Manager Seller & Order Status */
         document.getElementById('editor-body').addEventListener('change', function (e) {
           var t = e.target;
           if (t && t.hasAttribute('data-order-status')) {
@@ -3815,60 +3747,19 @@
 
         document.getElementById('editor-body').addEventListener('input', function (e) {
           var t = e.target;
-          if (t.hasAttribute('data-sfield')) {
-            var sf = t.getAttribute('data-sfield');
-            state.seller[sf] = t.value;
+          if (t && t.hasAttribute('data-sfield')) {
+            state.seller[t.getAttribute('data-sfield')] = t.value;
             saveSeller();
             var prev = document.getElementById('seller-live-preview');
             if (prev) prev.innerHTML = renderSellerCardHtml(state.seller, { showActions: false });
-            return;
           }
-          var p = getProduct(state.selectedEditorId);
-          if (!p) return;
-          if (t.hasAttribute('data-reframe')) {
-            var prop = t.getAttribute('data-reframe');
-            p[prop] = Number(t.value);
-            if (prop === 'zoom') document.getElementById('lbl-zoom').textContent = Math.round(p.zoom * 100) + '%';
-            if (prop === 'posX') document.getElementById('lbl-x').textContent = p.posX + '%';
-            if (prop === 'posY') document.getElementById('lbl-y').textContent = p.posY + '%';
-            if (prop === 'rotate') document.getElementById('lbl-rot').textContent = p.rotate + '°';
-            var img = document.querySelector('#ed-preview img');
-            if (img) img.setAttribute('style', getImgStyle(p));
-            saveMeta(); renderHeroCollage(); renderProducts();
-          } else if (t.hasAttribute('data-field')) {
-            var f = t.getAttribute('data-field');
-            p[f] = f === 'price' ? Math.max(0, Number(t.value) || 0) : t.value;
-            saveMeta(); renderHeroCollage(); renderCategories(); renderProducts(); renderCart();
-          }
-        });
-
-        /* Drag & Drop */
-        document.addEventListener('dragover', function (e) {
-          e.preventDefault();
-          var zone = e.target.closest('[data-drop-id], [data-logo-drop]');
-          document.querySelectorAll('.is-dragover').forEach(function (el) { if (el !== zone) el.classList.remove('is-dragover'); });
-          if (zone) zone.classList.add('is-dragover');
-        });
-        document.addEventListener('dragleave', function (e) {
-          var zone = e.target.closest('[data-drop-id], [data-logo-drop]');
-          if (zone && !zone.contains(e.relatedTarget)) zone.classList.remove('is-dragover');
-        });
-        document.addEventListener('drop', function (e) {
-          e.preventDefault();
-          document.querySelectorAll('.is-dragover').forEach(function (el) { el.classList.remove('is-dragover'); });
-          var files = e.dataTransfer && e.dataTransfer.files;
-          if (!files || !files.length) return;
-          if (e.target.closest('[data-logo-drop]')) { assignLogoFile(files[0]); return; }
-          var zone = e.target.closest('[data-drop-id]');
-          if (zone) { assignPhoto(Number(zone.getAttribute('data-drop-id')), files[0]); return; }
-          handleBulkUpload(files);
         });
 
         /* Keyboard */
         document.addEventListener('keydown', function (e) {
           if (e.key === 'Escape') {
             if (document.getElementById('lightbox-overlay').classList.contains('is-open')) closeLightbox();
-            else { closeCart(); closeModal('detail-overlay'); closeModal('editor-overlay'); closeModal('checkout-overlay'); closeModal('purchaseModal'); }
+            else { closeCart(); closeModal('detail-overlay'); closeModal('editor-overlay'); closeModal('purchaseModal'); }
           } else if (document.getElementById('lightbox-overlay').classList.contains('is-open')) {
             if (e.key === 'ArrowLeft') stepLightbox(-1);
             if (e.key === 'ArrowRight') stepLightbox(1);
@@ -3877,10 +3768,9 @@
       }
 
       function boot() {
-        loadStoredPhotos().then(function () {
-          refreshAll();
-          initEvents();
-        });
+        initFavicon();
+        refreshAll();
+        initEvents();
       }
 
       if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
