@@ -1355,7 +1355,7 @@
     }
 
     /* =====================================================================
-       PURCHASE MODAL, SELLER CONTACT CARD & 3-TAB MANAGER
+       PURCHASE MODAL & SELLER CONTACT CARD (SPLIT BUY / SUPPORT SECTIONS)
        ===================================================================== */
     .purchase-item-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
     .purchase-item-row {
@@ -1440,18 +1440,68 @@
     .seller-phone-num { font-family: var(--font-mono); font-size: 1.15rem; font-weight: 900; color: #0077B6; }
     .seller-info-grid { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; color: #1F1B24; }
     .seller-info-line { display: flex; align-items: flex-start; gap: 8px; line-height: 1.4; }
+
+    /* Hai nhóm nút tách riêng: Liên hệ mua hàng (trên) & Liên hệ hỗ trợ (dưới) */
+    .seller-contact-groups {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 6px;
+    }
+    .seller-action-group {
+      border-radius: 16px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.78);
+    }
+    .seller-action-group.group-buy {
+      border: 2px solid rgba(0, 152, 116, 0.30);
+      background: linear-gradient(135deg, rgba(236, 253, 245, 0.90) 0%, rgba(224, 247, 255, 0.90) 100%);
+    }
+    .seller-action-group.group-support {
+      border: 2px dashed rgba(139, 92, 246, 0.34);
+      background: linear-gradient(135deg, rgba(255, 247, 237, 0.88) 0%, rgba(253, 242, 248, 0.88) 100%);
+    }
+    .seller-group-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .group-buy .seller-group-label { color: var(--emerald-deep); }
+    .group-support .seller-group-label { color: #6D28D9; }
+    .seller-group-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .group-buy .seller-group-dot { background: var(--emerald); }
+    .group-support .seller-group-dot { background: var(--orchid); }
+
     .seller-actions-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 8px;
-      padding-top: 4px;
+    }
+    .seller-actions-grid.cols-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .seller-actions-grid.cols-3 {
+      grid-template-columns: repeat(3, 1fr);
     }
     .seller-action-btn {
       min-height: 44px;
-      padding: 8px 12px;
+      padding: 9px 10px;
       border-radius: 14px;
       font-weight: 800;
-      font-size: 0.82rem;
+      font-size: 0.81rem;
+      line-height: 1.25;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
@@ -1469,96 +1519,6 @@
     .sab-fb   { background: linear-gradient(135deg, #1877F2, #3B82F6); }
     .sab-mail { background: linear-gradient(135deg, #F24E8C, #7B4CE2); }
     .sab-copy { background: linear-gradient(135deg, #1F1B24, #524B68); }
-
-    .mgr-tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      padding: 10px 18px;
-      background: #FFFBF0;
-      border-bottom: 2px dashed rgba(31, 26, 46, 0.12);
-      flex-shrink: 0;
-    }
-    .mgr-tab-btn {
-      min-height: 40px;
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      font-weight: 800;
-      font-size: 0.84rem;
-      background: #FFFFFF;
-      color: var(--ink-soft);
-      border: 2px solid rgba(31, 26, 46, 0.1);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .mgr-tab-btn.is-active {
-      background: linear-gradient(135deg, #009874, #00A8E8);
-      color: #FFFFFF;
-      border-color: transparent;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .fixed-notice {
-      padding: 11px 14px;
-      border-radius: 14px;
-      background: #E0F7FF;
-      border: 1.5px solid rgba(0, 119, 182, 0.28);
-      color: #005B8A;
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-      line-height: 1.45;
-    }
-
-    .fixed-prod-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .fixed-prod-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px;
-      border-radius: 16px;
-      border: 2px solid rgba(31, 26, 46, 0.08);
-      background: #FFFDF9;
-    }
-
-    .fixed-prod-thumb { width: 58px; flex-shrink: 0; }
-
-    .order-card {
-      background: #FFFDF9;
-      border: 2px solid rgba(31, 26, 46, 0.1);
-      border-radius: 16px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .order-card-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-bottom: 6px;
-      border-bottom: 1.5px dashed rgba(31, 26, 46, 0.12);
-    }
-    .order-status-select {
-      padding: 6px 10px;
-      border-radius: var(--radius-pill);
-      border: 2px solid transparent;
-      font-weight: 800;
-      font-size: 0.78rem;
-      cursor: pointer;
-    }
-    .st-pending   { background: #FEF3C7; color: #92400E; border-color: #F59E0B; }
-    .st-contacted { background: #E0F7FF; color: #0077B6; border-color: #00A8E8; }
-    .st-done      { background: #D1FAE5; color: #065F46; border-color: #009874; }
-    .st-cancel    { background: #FFE4E6; color: #9F1239; border-color: #E63946; }
 
     /* =====================================================================
        FOOTER
@@ -2008,7 +1968,9 @@
 
     /* Responsive Breakpoints */
     @media (max-width: 559px) {
-      .seller-actions-grid { grid-template-columns: 1fr; }
+      .seller-actions-grid,
+      .seller-actions-grid.cols-2,
+      .seller-actions-grid.cols-3 { grid-template-columns: 1fr; }
       .form-grid-2 { grid-template-columns: 1fr; }
       .combo-mini-card { width: 82px; height: 82px; }
     }
@@ -2067,16 +2029,6 @@
       </div>
 
       <div class="header-actions">
-        <button type="button" class="pill-btn btn-violet" data-action="open-editor" aria-label="Quản lý">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line>
-            <line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line>
-            <line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line>
-          </svg>
-          <span class="desktop-lbl">Quản lý</span>
-        </button>
-
         <button id="header-fav-btn" type="button" class="pill-btn btn-fav" data-action="toggle-fav-filter" aria-label="Yêu thích">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
@@ -2273,24 +2225,6 @@
     </div>
   </aside>
 
-  <!-- Manager Modal (Read-only Fixed Catalog, Seller Info & Orders) -->
-  <div id="editor-overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Quản lý gian hàng">
-    <div class="modal-box wide">
-      <div class="modal-top-strip" aria-hidden="true"></div>
-      <div class="modal-header">
-        <h3 class="modal-title">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
-          <span>Quản lý gian hàng</span>
-        </h3>
-        <button type="button" class="close-btn" data-action="close-editor" aria-label="Đóng">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
-        </button>
-      </div>
-      <div class="mgr-tabs" id="mgr-tabs" role="tablist"></div>
-      <div class="modal-body" id="editor-body"></div>
-    </div>
-  </div>
-
   <!-- Direct Purchase & Seller Contact Modal -->
   <div id="purchaseModal" class="overlay" role="dialog" aria-modal="true" aria-label="Mua hàng">
     <div class="modal-box">
@@ -2350,7 +2284,6 @@
       'use strict';
 
       var USER_KEY = 'recraft_user_state_v3';
-      var SELLER_KEY = 'recraft_seller_v1';
       var ORDERS_KEY = 'recraft_orders_v1';
       var DEFAULT_LOGO_FILE = 'image_52d782.jpg';
 
@@ -2557,23 +2490,17 @@
 
       var HERO_SHOWCASE_IDS = [1, 4, 5, 11];
 
+      /* Thông tin người bán cố định trong mã nguồn (không phụ thuộc localStorage) */
       var DEFAULT_SELLER = {
-        name: 'Nguyễn Minh Anh (Mẫu - sửa trong Quản lý)',
-        phone: '0912 345 678',
-        zalo: '0912 345 678',
+        name: 'Nguyễn Văn A',
+        phone: '0123456789',
+        zalo: '0123456789',
         facebook: '',
         email: 'recraft.haihau@example.com',
         location: 'Trường THPT A Hải Hậu, Ninh Bình',
         hours: '07:00 – 21:00 hàng ngày',
         paymentNote: 'Tiền mặt khi nhận hàng hoặc chuyển khoản sau khi trao đổi'
       };
-
-      var ORDER_STATUSES = [
-        { value: 'Chờ liên hệ', cls: 'st-pending' },
-        { value: 'Đã liên hệ', cls: 'st-contacted' },
-        { value: 'Hoàn thành', cls: 'st-done' },
-        { value: 'Đã hủy', cls: 'st-cancel' }
-      ];
 
       var CATS = {
         all:    { label: 'Tất cả',             bg: 'linear-gradient(90deg,#0FA968,#00B4D8,#EC4899)', soft: '#F4F1FA', color: '#1F1A2E', icon: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>' },
@@ -2686,7 +2613,7 @@
       }
 
       /* =====================================================================
-         STATE (Products are strictly fixed from FIXED_PRODUCTS)
+         STATE (Products & seller info are strictly fixed from code)
          ===================================================================== */
       function getProduct(id) {
         var t = Number(id);
@@ -2707,15 +2634,6 @@
         } catch (err) { return { favs: [], cart: [] }; }
       }
 
-      function loadSeller() {
-        try {
-          var raw = window.localStorage.getItem(SELLER_KEY);
-          if (!raw) return Object.assign({}, DEFAULT_SELLER);
-          var obj = JSON.parse(raw);
-          return (obj && typeof obj === 'object') ? Object.assign({}, DEFAULT_SELLER, obj) : Object.assign({}, DEFAULT_SELLER);
-        } catch (err) { return Object.assign({}, DEFAULT_SELLER); }
-      }
-
       function loadOrders() {
         try {
           var raw = window.localStorage.getItem(ORDERS_KEY);
@@ -2730,7 +2648,7 @@
         products: FIXED_PRODUCTS,
         favs: savedUser.favs,
         cart: savedUser.cart,
-        seller: loadSeller(),
+        seller: Object.assign({}, DEFAULT_SELLER),
         orders: loadOrders(),
         cat: 'all',
         onlyFavs: false,
@@ -2738,7 +2656,6 @@
         sort: 'default',
         discountRate: 0,
         couponStatus: '',
-        managerTab: 'products',
         lightboxId: null,
         purchase: {
           mode: 'single',
@@ -2754,11 +2671,6 @@
 
       function saveUserState() {
         try { window.localStorage.setItem(USER_KEY, JSON.stringify({ favs: state.favs, cart: state.cart })); }
-        catch (err) { /* ignore */ }
-      }
-
-      function saveSeller() {
-        try { window.localStorage.setItem(SELLER_KEY, JSON.stringify(state.seller)); }
         catch (err) { /* ignore */ }
       }
 
@@ -3050,7 +2962,6 @@
         renderCategories();
         renderProducts();
         renderCart();
-        if (document.getElementById('editor-overlay').classList.contains('is-open')) renderEditor();
       }
 
       /* =====================================================================
@@ -3071,8 +2982,16 @@
         document.getElementById('cart-drawer').classList.remove('is-open');
         syncLock();
       }
-      function openModal(id) { document.getElementById(id).classList.add('is-open'); syncLock(); }
-      function closeModal(id) { document.getElementById(id).classList.remove('is-open'); syncLock(); }
+      function openModal(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.add('is-open');
+        syncLock();
+      }
+      function closeModal(id) {
+        var el = document.getElementById(id);
+        if (el) el.classList.remove('is-open');
+        syncLock();
+      }
 
       function openDetail(id) {
         var p = getProduct(id);
@@ -3139,21 +3058,8 @@
       }
 
       /* =====================================================================
-         MANAGER MODAL (Fixed Catalog Info + Seller Settings + Orders)
+         SELLER CONTACT CARD (Tách riêng Liên hệ mua hàng & Liên hệ hỗ trợ)
          ===================================================================== */
-      function renderMgrTabs() {
-        var tabs = document.getElementById('mgr-tabs');
-        if (!tabs) return;
-        var defs = [
-          { key: 'products', label: 'Sản phẩm cố định (' + state.products.length + ')' },
-          { key: 'seller', label: 'Thông tin người bán' },
-          { key: 'orders', label: 'Đơn hàng (' + state.orders.length + ')' }
-        ];
-        tabs.innerHTML = defs.map(function (t) {
-          return '<button type="button" role="tab" class="mgr-tab-btn' + (state.managerTab === t.key ? ' is-active' : '') + '" data-action="mgr-tab" data-tab="' + t.key + '">' + escHtml(t.label) + '</button>';
-        }).join('');
-      }
-
       function renderSellerCardHtml(seller, opts) {
         opts = opts || {};
         var phoneDigits = digitsOnly(normalizeVnPhone(seller.phone));
@@ -3162,6 +3068,34 @@
         var emailClean = String(seller.email || '').trim();
         var smsBody = opts.orderSummary ? ('sms:' + phoneDigits + '?body=' + encodeURIComponent(opts.orderSummary)) : '';
         var showActions = opts.showActions !== false;
+
+        var buyButtonsHtml =
+          (phoneDigits ? '<a class="seller-action-btn sab-call" href="tel:' + phoneDigits + '">📞 Gọi Ngay</a>' : '') +
+          (zaloUrl ? '<a class="seller-action-btn sab-zalo" href="' + escHtml(zaloUrl) + '" target="_blank" rel="noopener">💬 Nhắn Zalo</a>' : '');
+
+        var supportButtonsHtml =
+          (smsBody ? '<a class="seller-action-btn sab-sms" href="' + escHtml(smsBody) + '">✉️ Gửi SMS kèm đơn</a>' : '') +
+          (emailClean ? '<a class="seller-action-btn sab-mail" href="mailto:' + escHtml(emailClean) + '">📧 Gửi Email</a>' : '') +
+          (opts.orderSummary ? '<button type="button" class="seller-action-btn sab-copy" data-action="copy-order-summary">📋 Sao chép đơn hàng</button>' : '') +
+          (fbUrl ? '<a class="seller-action-btn sab-fb" href="' + escHtml(fbUrl) + '" target="_blank" rel="noopener">📘 Facebook</a>' : '');
+
+        var actionsHtml = '';
+        if (showActions && (buyButtonsHtml || supportButtonsHtml)) {
+          actionsHtml = '<div class="seller-contact-groups no-print">' +
+            (buyButtonsHtml
+              ? '<div class="seller-action-group group-buy">' +
+                  '<div class="seller-group-label"><span class="seller-group-dot" aria-hidden="true"></span><span>Liên hệ mua hàng</span></div>' +
+                  '<div class="seller-actions-grid cols-2">' + buyButtonsHtml + '</div>' +
+                '</div>'
+              : '') +
+            (supportButtonsHtml
+              ? '<div class="seller-action-group group-support">' +
+                  '<div class="seller-group-label"><span class="seller-group-dot" aria-hidden="true"></span><span>Liên hệ hỗ trợ</span></div>' +
+                  '<div class="seller-actions-grid cols-3">' + supportButtonsHtml + '</div>' +
+                '</div>'
+              : '') +
+          '</div>';
+        }
 
         return '<div class="seller-card">' +
           '<div class="seller-card-head">' +
@@ -3183,114 +3117,8 @@
             (seller.hours ? '<div class="seller-info-line"><span>🕒</span><span><strong>Giờ liên hệ:</strong> ' + escHtml(seller.hours) + '</span></div>' : '') +
             (seller.paymentNote ? '<div class="seller-info-line"><span>💳</span><span><strong>Thanh toán:</strong> ' + escHtml(seller.paymentNote) + '</span></div>' : '') +
           '</div>' +
-          (showActions
-            ? '<div class="seller-actions-grid no-print">' +
-                (phoneDigits ? '<a class="seller-action-btn sab-call" href="tel:' + phoneDigits + '">📞 Gọi ngay</a>' : '') +
-                (zaloUrl ? '<a class="seller-action-btn sab-zalo" href="' + escHtml(zaloUrl) + '" target="_blank" rel="noopener">💬 Nhắn Zalo</a>' : '') +
-                (smsBody ? '<a class="seller-action-btn sab-sms" href="' + escHtml(smsBody) + '">✉️ Gửi SMS kèm đơn</a>' : '') +
-                (fbUrl ? '<a class="seller-action-btn sab-fb" href="' + escHtml(fbUrl) + '" target="_blank" rel="noopener">📘 Facebook</a>' : '') +
-                (emailClean ? '<a class="seller-action-btn sab-mail" href="mailto:' + escHtml(emailClean) + '">📧 Gửi Email</a>' : '') +
-                (opts.orderSummary ? '<button type="button" class="seller-action-btn sab-copy" data-action="copy-order-summary">📋 Sao chép đơn hàng</button>' : '') +
-              '</div>'
-            : '') +
+          actionsHtml +
         '</div>';
-      }
-
-      function renderEditor() {
-        renderMgrTabs();
-        var body = document.getElementById('editor-body');
-
-        if (state.managerTab === 'seller') {
-          var s = state.seller;
-          body.innerHTML =
-            '<div class="fixed-notice">Lưu ý: Thông tin chỉnh sửa tại đây chỉ lưu trên trình duyệt thiết bị hiện tại. Để mọi khách truy cập đều thấy thông tin thật, hãy cập nhật cố định vào biến <code>DEFAULT_SELLER</code> trong file <code>index.html</code>.</div>' +
-            '<div class="detail-grid">' +
-              '<div>' +
-                '<div class="form-group"><label class="form-label">Họ và tên người bán *</label><input class="form-input" type="text" data-sfield="name" value="' + escHtml(s.name) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Số điện thoại *</label><input class="form-input" type="tel" data-sfield="phone" value="' + escHtml(s.phone) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Zalo (SĐT hoặc link https://...)</label><input class="form-input" type="text" data-sfield="zalo" value="' + escHtml(s.zalo) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Facebook / Messenger URL</label><input class="form-input" type="url" placeholder="https://facebook.com/..." data-sfield="facebook" value="' + escHtml(s.facebook) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Email liên hệ</label><input class="form-input" type="email" data-sfield="email" value="' + escHtml(s.email) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Địa chỉ / Điểm giao dịch</label><input class="form-input" type="text" data-sfield="location" value="' + escHtml(s.location) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Khung giờ liên hệ</label><input class="form-input" type="text" data-sfield="hours" value="' + escHtml(s.hours) + '" /></div>' +
-                '<div class="form-group"><label class="form-label">Ghi chú thanh toán / giao nhận</label><textarea class="form-input" rows="2" data-sfield="paymentNote">' + escHtml(s.paymentNote) + '</textarea></div>' +
-                '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">' +
-                  '<button type="button" class="btn-buy-now" style="flex:0 1 auto;padding:0 18px;" data-action="save-seller">Lưu tạm trên máy này</button>' +
-                  '<button type="button" class="pill-btn btn-soft" data-action="reset-seller">Khôi phục mẫu</button>' +
-                '</div>' +
-              '</div>' +
-              '<div>' +
-                '<div style="font-weight:900;font-size:0.86rem;color:var(--ink-soft);margin-bottom:8px;">Xem trước thẻ liên hệ người bán:</div>' +
-                '<div id="seller-live-preview">' + renderSellerCardHtml(s, { showActions: false }) + '</div>' +
-              '</div>' +
-            '</div>';
-          return;
-        }
-
-        if (state.managerTab === 'orders') {
-          if (!state.orders.length) {
-            body.innerHTML = '<div style="text-align:center;padding:48px 16px;color:var(--ink-soft);font-weight:800;">Chưa có đơn hàng nào được ghi nhận trên thiết bị này.</div>';
-            return;
-          }
-          var rows = state.orders.map(function (o) {
-            var phoneD = digitsOnly(normalizeVnPhone(o.buyerPhone));
-            var stDef = ORDER_STATUSES.find(function (x) { return x.value === o.status; }) || ORDER_STATUSES[0];
-            var itemsTxt = (o.items || []).map(function (it) { return escHtml(it.name) + ' × ' + it.qty; }).join(', ');
-            return '<div class="order-card">' +
-              '<div class="order-card-head">' +
-                '<div><strong style="font-family:var(--font-mono);color:#E63946;font-size:1rem;">' + escHtml(o.code) + '</strong> <span style="font-size:0.78rem;color:var(--ink-soft);font-weight:700;">' + escHtml(o.time) + '</span></div>' +
-                '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
-                  '<select class="order-status-select ' + stDef.cls + '" data-order-status="' + escHtml(o.code) + '">' +
-                    ORDER_STATUSES.map(function (st) { return '<option value="' + escHtml(st.value) + '"' + (o.status === st.value ? ' selected' : '') + '>' + escHtml(st.value) + '</option>'; }).join('') +
-                  '</select>' +
-                  '<button type="button" class="close-btn" style="width:30px;height:30px;" data-action="delete-order" data-code="' + escHtml(o.code) + '" title="Xóa đơn">' + ICONS.trash + '</button>' +
-                '</div>' +
-              '</div>' +
-              '<div style="font-size:0.86rem;font-weight:700;">Sản phẩm: ' + itemsTxt + ' — <strong style="color:#009874;">' + fmtVnd(o.total) + '</strong></div>' +
-              '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:0.84rem;">' +
-                '<span><strong>SĐT người mua:</strong> ' + escHtml(o.buyerPhone) + (o.buyerName ? ' (' + escHtml(o.buyerName) + ')' : '') + '</span>' +
-                (phoneD ? '<a class="pill-btn btn-cart" style="padding:4px 10px;font-size:0.76rem;text-decoration:none;" href="tel:' + phoneD + '">📞 Gọi lại</a>' : '') +
-                (phoneD ? '<a class="pill-btn btn-aqua" style="padding:4px 10px;font-size:0.76rem;text-decoration:none;" href="https://zalo.me/' + phoneD + '" target="_blank" rel="noopener">💬 Zalo</a>' : '') +
-              '</div>' +
-              (o.note ? '<div style="font-size:0.8rem;color:var(--ink-soft);"><strong>Ghi chú:</strong> ' + escHtml(o.note) + '</div>' : '') +
-            '</div>';
-          }).join('');
-
-          body.innerHTML =
-            '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">' +
-              '<div style="font-weight:800;font-size:0.88rem;color:var(--ink-soft);">Tổng cộng: ' + state.orders.length + ' đơn hàng</div>' +
-              '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-                '<button type="button" class="pill-btn btn-aqua" data-action="export-orders-csv">Xuất CSV</button>' +
-                '<button type="button" class="pill-btn btn-fav" data-action="clear-all-orders">Xóa tất cả</button>' +
-              '</div>' +
-            '</div>' +
-            '<div style="display:flex;flex-direction:column;gap:10px;max-height:58vh;overflow-y:auto;">' + rows + '</div>';
-          return;
-        }
-
-        /* Read-only Fixed Products List */
-        var singleCount = state.products.filter(function (x) { return !x.isCombo; }).length;
-        var prodRows = state.products.map(function (p) {
-          var imgNote = p.isCombo
-            ? ('Ghép 3 ảnh: ' + (p.comboImages || []).join(', '))
-            : ('Ảnh: ' + p.image);
-          return '<div class="fixed-prod-row">' +
-            '<div class="fixed-prod-thumb">' + photoFrameHtml(p) + '</div>' +
-            '<div style="flex:1;min-width:0;">' +
-              '<div style="font-size:0.72rem;font-weight:800;color:' + p.theme.accent + ';">' + escHtml(p.type) + '</div>' +
-              '<div style="font-weight:900;font-size:0.96rem;">' + escHtml(p.name) + ' — <span style="color:#009874;">' + fmtVnd(p.price) + '</span>' + (p.originalPrice ? ' <span class="card-price-old">' + fmtVnd(p.originalPrice) + '</span>' : '') + '</div>' +
-              '<div style="font-size:0.8rem;color:var(--ink-soft);margin:2px 0 4px;">' + escHtml(p.desc) + '</div>' +
-              '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
-                '<span class="missing-hint">' + escHtml(imgNote) + '</span>' +
-                (!p.isCombo ? '<button type="button" class="pill-btn btn-soft" style="padding:3px 9px;font-size:0.72rem;" data-action="copy-text" data-text="' + escHtml(p.image) + '">Sao chép tên file</button>' : '') +
-              '</div>' +
-            '</div>' +
-          '</div>';
-        }).join('');
-
-        body.innerHTML =
-          '<div class="fixed-notice">Danh sách gồm <strong>' + singleCount + ' sản phẩm lẻ + 1 combo ưu đãi</strong> đã được <strong>cố định trong mã nguồn</strong>. Khi đăng lên hosting, hãy đặt đủ <strong>' + singleCount + ' file ảnh sản phẩm</strong> cùng logo <code>' + escHtml(DEFAULT_LOGO_FILE) + '</code> ngang hàng với <code>index.html</code> (combo tự ghép từ 3 ảnh lọ hoa sẵn có).</div>' +
-          '<div class="fixed-prod-list">' + prodRows + '</div>';
       }
 
       /* =====================================================================
@@ -3584,37 +3412,6 @@
           }
           else if (act === 'copy-seller-phone') copyText(btn.getAttribute('data-phone') || '', 'Đã sao chép SĐT người bán!');
           else if (act === 'copy-order-summary') copyText(state.purchase.lastSummary || '', 'Đã sao chép nội dung đơn hàng!');
-          else if (act === 'copy-text') copyText(btn.getAttribute('data-text') || '', 'Đã sao chép!');
-          else if (act === 'mgr-tab') { state.managerTab = btn.getAttribute('data-tab') || 'products'; renderEditor(); }
-          else if (act === 'save-seller') { saveSeller(); toast('Đã lưu thông tin người bán trên thiết bị này!', 'linear-gradient(135deg,#009874,#00A8E8)'); }
-          else if (act === 'reset-seller') { state.seller = Object.assign({}, DEFAULT_SELLER); saveSeller(); renderEditor(); toast('Đã khôi phục thông tin mẫu', '#00A8E8'); }
-          else if (act === 'delete-order') {
-            var dcode = btn.getAttribute('data-code');
-            state.orders = state.orders.filter(function (o) { return o.code !== dcode; });
-            saveOrders(); renderEditor(); toast('Đã xóa đơn hàng', '#E63946');
-          }
-          else if (act === 'clear-all-orders') {
-            if (!state.orders.length) return;
-            state.orders = []; saveOrders(); renderEditor(); toast('Đã xóa tất cả đơn hàng', '#E63946');
-          }
-          else if (act === 'export-orders-csv') {
-            var header = ['Ma don', 'Thoi gian', 'Trang thai', 'SDT nguoi mua', 'Ten nguoi mua', 'San pham', 'Tong tien', 'Ghi chu'];
-            var csvRows = [header.join(',')];
-            state.orders.forEach(function (o) {
-              var prodStr = (o.items || []).map(function (i) { return i.name + ' x' + i.qty; }).join('; ');
-              var cols = [o.code, o.time, o.status, o.buyerPhone, o.buyerName || '', prodStr, o.total, o.note || ''];
-              csvRows.push(cols.map(function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; }).join(','));
-            });
-            try {
-              var blob = new Blob(['\uFEFF' + csvRows.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
-              var url = URL.createObjectURL(blob);
-              var a = document.createElement('a');
-              a.href = url; a.download = 'don-hang-recraft.csv';
-              document.body.appendChild(a); a.click(); document.body.removeChild(a);
-              URL.revokeObjectURL(url);
-              toast('Đã xuất file CSV!', 'linear-gradient(135deg,#009874,#00A8E8)');
-            } catch (err) { toast('Không thể xuất CSV', '#E63946'); }
-          }
           else if (act === 'open-detail') { e.stopPropagation(); openDetail(id); }
           else if (act === 'close-detail') closeModal('detail-overlay');
           else if (act === 'open-cart') { e.preventDefault(); openCart(); }
@@ -3655,8 +3452,6 @@
           else if (act === 'print-ticket') {
             try { window.print(); } catch (err) { toast('Không thể in trên thiết bị này', '#E63946'); }
           }
-          else if (act === 'open-editor') { renderEditor(); openModal('editor-overlay'); }
-          else if (act === 'close-editor') closeModal('editor-overlay');
           else if (act === 'open-lightbox') { e.stopPropagation(); openLightbox(id); }
           else if (act === 'close-lightbox') closeLightbox();
           else if (act === 'lb-prev') stepLightbox(-1);
@@ -3686,7 +3481,7 @@
               return p ? { id: p.id, name: fullTitleOf(p), qty: it.qty, price: p.price, sub: p.price * it.qty } : null;
             }).filter(Boolean);
             var code = '#RC-' + Math.floor(1000 + Math.random() * 9000);
-            var seller = Object.assign({}, state.seller);
+            var seller = Object.assign({}, DEFAULT_SELLER);
             var order = {
               code: code,
               time: formatNow(),
@@ -3735,31 +3530,11 @@
           }
         });
 
-        /* Manager Seller & Order Status */
-        document.getElementById('editor-body').addEventListener('change', function (e) {
-          var t = e.target;
-          if (t && t.hasAttribute('data-order-status')) {
-            var code = t.getAttribute('data-order-status');
-            var ord = state.orders.find(function (o) { return o.code === code; });
-            if (ord) { ord.status = t.value; saveOrders(); renderEditor(); toast('Đã cập nhật trạng thái đơn', '#009874'); }
-          }
-        });
-
-        document.getElementById('editor-body').addEventListener('input', function (e) {
-          var t = e.target;
-          if (t && t.hasAttribute('data-sfield')) {
-            state.seller[t.getAttribute('data-sfield')] = t.value;
-            saveSeller();
-            var prev = document.getElementById('seller-live-preview');
-            if (prev) prev.innerHTML = renderSellerCardHtml(state.seller, { showActions: false });
-          }
-        });
-
         /* Keyboard */
         document.addEventListener('keydown', function (e) {
           if (e.key === 'Escape') {
             if (document.getElementById('lightbox-overlay').classList.contains('is-open')) closeLightbox();
-            else { closeCart(); closeModal('detail-overlay'); closeModal('editor-overlay'); closeModal('purchaseModal'); }
+            else { closeCart(); closeModal('detail-overlay'); closeModal('purchaseModal'); }
           } else if (document.getElementById('lightbox-overlay').classList.contains('is-open')) {
             if (e.key === 'ArrowLeft') stepLightbox(-1);
             if (e.key === 'ArrowRight') stepLightbox(1);
